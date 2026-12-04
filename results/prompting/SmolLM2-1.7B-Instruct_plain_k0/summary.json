@@ -1,0 +1,78 @@
+{
+  "setting": "SmolLM2-1.7B-Instruct_plain_k0",
+  "args": {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "instruction": "plain",
+    "k": 0,
+    "order": "interleaved",
+    "seed": 0,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home1/scur0073/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home1/scur0073/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.8383858662919093,
+      "positive_share": 0.34832362979321424,
+      "label_mass": 0.9952087964405618,
+      "n": 4981,
+      "seconds": 43.2,
+      "seconds_per_1k": 8.7,
+      "gpu_memory_gb": 12.06,
+      "demos": []
+    },
+    "1": {
+      "accuracy": 0.8377835775948604,
+      "positive_share": 0.3613732182292712,
+      "label_mass": 0.9948413419546408,
+      "n": 4981,
+      "seconds": 41.8,
+      "seconds_per_1k": 8.4,
+      "gpu_memory_gb": 12.05,
+      "demos": []
+    },
+    "2": {
+      "accuracy": 0.8391889178879743,
+      "positive_share": 0.3487251555912467,
+      "label_mass": 0.9949965127989653,
+      "n": 4981,
+      "seconds": 41.3,
+      "seconds_per_1k": 8.3,
+      "gpu_memory_gb": 12.05,
+      "demos": []
+    },
+    "3": {
+      "accuracy": 0.8422003613732182,
+      "positive_share": 0.345111423408954,
+      "label_mass": 0.9951311142132048,
+      "n": 4981,
+      "seconds": 42.1,
+      "seconds_per_1k": 8.5,
+      "gpu_memory_gb": 12.04,
+      "demos": []
+    },
+    "4": {
+      "accuracy": 0.8337349397590361,
+      "positive_share": 0.34156626506024096,
+      "label_mass": 0.9949144725307232,
+      "n": 4980,
+      "seconds": 41.7,
+      "seconds_per_1k": 8.4,
+      "gpu_memory_gb": 12.09,
+      "demos": []
+    }
+  },
+  "mean_accuracy": 0.8382587325813997,
+  "std_accuracy": 0.0027242730765585565
+}

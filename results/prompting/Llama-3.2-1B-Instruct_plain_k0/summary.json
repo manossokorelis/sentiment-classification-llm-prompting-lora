@@ -1,0 +1,78 @@
+{
+  "setting": "Llama-3.2-1B-Instruct_plain_k0",
+  "args": {
+    "model": "meta-llama/Llama-3.2-1B-Instruct",
+    "instruction": "plain",
+    "k": 0,
+    "order": "interleaved",
+    "seed": 0,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home1/scur0073/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home1/scur0073/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.8329652680184702,
+      "positive_share": 0.36016864083517364,
+      "label_mass": 0.7719891638177375,
+      "n": 4981,
+      "seconds": 28.5,
+      "seconds_per_1k": 5.7,
+      "gpu_memory_gb": 5.74,
+      "demos": []
+    },
+    "1": {
+      "accuracy": 0.830556113230275,
+      "positive_share": 0.3738205179682795,
+      "label_mass": 0.7832194672371434,
+      "n": 4981,
+      "seconds": 27.4,
+      "seconds_per_1k": 5.5,
+      "gpu_memory_gb": 5.75,
+      "demos": []
+    },
+    "2": {
+      "accuracy": 0.8399919694840393,
+      "positive_share": 0.36920297129090546,
+      "label_mass": 0.7839637648416765,
+      "n": 4981,
+      "seconds": 27.1,
+      "seconds_per_1k": 5.4,
+      "gpu_memory_gb": 5.73,
+      "demos": []
+    },
+    "3": {
+      "accuracy": 0.8379843404938767,
+      "positive_share": 0.35695643445091346,
+      "label_mass": 0.7785308583425551,
+      "n": 4981,
+      "seconds": 27.6,
+      "seconds_per_1k": 5.5,
+      "gpu_memory_gb": 5.74,
+      "demos": []
+    },
+    "4": {
+      "accuracy": 0.8383534136546185,
+      "positive_share": 0.3682730923694779,
+      "label_mass": 0.7817463586079068,
+      "n": 4980,
+      "seconds": 27.3,
+      "seconds_per_1k": 5.5,
+      "gpu_memory_gb": 5.73,
+      "demos": []
+    }
+  },
+  "mean_accuracy": 0.835970220976256,
+  "std_accuracy": 0.003584774771081602
+}

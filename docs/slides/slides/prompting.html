@@ -1,0 +1,39 @@
+<section id="prompting">
+<div class="head">
+<p class="eyebrow">01 · PROMPTING QWEN2.5-0.5B-INSTRUCT</p>
+<h2 class="title">Zero-shot already beats the LSTM; <i>examples don’t help</i></h2>
+</div>
+<div class="row">
+<div class="col rise" style="width:700px; --i:1">
+<h3 class="h3">From prompt to label</h3>
+<div class="card">
+<p class="label first">SYSTEM</p>
+<p class="txt">Is this movie review negative or positive? Answer with one word.</p>
+<p class="label">USER</p>
+<p class="txt">Input: I didn’t like it… 3/10! Answer:</p>
+</div>
+<div class="probs">
+<div class="stack" style="gap:12px">
+<p class="label">NEXT-WORD PROBABILITY</p>
+<div class="prow"><p class="word">“negative”</p><div class="track"><div class="fill" style="width:266px"></div></div><p class="val hi">0.95</p></div>
+<div class="prow"><p class="word">“positive”</p><div class="track"><div class="fill grey" style="width:14px"></div></div><p class="val">0.05</p></div>
+</div>
+<div class="stack" style="align-self:flex-end; gap:6px; align-items:flex-start">
+<p class="arrow">→</p>
+<p class="pill">negative</p>
+</div>
+</div>
+<p class="txt">The larger probability is the answer. Nothing is generated, so every review gets a label, and sampling settings (T, top-p, top-k) never change it.</p>
+</div>
+<div class="col grow rise" style="--i:2">
+<h3 class="h3">Number of examples in the prompt</h3>
+<img src="/_blob/a0eaf563fe66d2f323593af5012ece21" alt="Validation accuracy per run with 0, 2, 4 and 8 examples in the prompt: 91.8%, 91.5%, 91.5%, 91.6%" style="width:868px; height:372px; object-fit:contain">
+<div class="strip">
+<div class="stack"><p class="fig mid">91.4–91.5%</p><p class="sub">any order of the 4 examples</p></div>
+<div class="stack"><p class="fig mid">91.2–92.4%</p><p class="sub">other wordings: “You are a film critic.” or label definitions</p></div>
+</div>
+</div>
+</div>
+<p class="foot">Code on GitHub: sentiment-classification-llm-prompting-lora</p>
+<p class="pg">1 / 5</p>
+</section>

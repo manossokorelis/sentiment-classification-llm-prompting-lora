@@ -1,0 +1,242 @@
+{
+  "setting": "plain_k8_interleaved_seed0",
+  "args": {
+    "instruction": "plain",
+    "k": 8,
+    "order": "interleaved",
+    "seed": 0,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.9172856856053001,
+      "positive_share": 0.4902629993977113,
+      "label_mass": 0.9913099920072366,
+      "n": 4981,
+      "seconds": 64.2,
+      "seconds_per_1k": 12.9,
+      "gpu_memory_gb": 2.72,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I thought it would at least be aesthetically beautiful. It was slow, pretentious, and boring. I almost fell asleep. There are some decent songs, but there is this one song at the end which is just some guy yelling out \"Yaowwww!\" while someone taps randomly on a wooden object. That being said, there are some pretty songs, but it's not worth seeing hte movie over. Go on itunes (they have the album), preview it, and choose the good ones. Half the movie is some guy making tea. Well, that's a slight exaggeration. But you'll see what I mean if you see it. That being said: DON'T SEE IT!"
+        },
+        {
+          "label": "positive",
+          "text": "There are not many movies around that have given me a feeling like Stardust did all throughout the course of the film. As magically fairy-tale-like as The Princess Bride, Stardust is most definitely the most wonderful fantasy spectacle of the 2000's as well as the 1990's. Exciting, hilarious and equipped with wonderful imagery as well as unforgettable characters, Michelle Pfeiffer and Robert DeNiro's especially, I challenge anyone to watch this movie without a smile. From the first ten minutes of the film you know perfectly well how it will end, but it is the journey and not the destination that enthralls the viewer from start to finish. Ten stars, and not a decimal less."
+        },
+        {
+          "label": "negative",
+          "text": "I don't think this movie was rated correctly. I took my copy and blacked out the PG rating and wrote down R. I would NOT recommend this for anyone under 17 or 18, whatever the R limit is. Why? It contains a scene in the jungle with several topless Indian women. I don't know about you, but that's not something for little children to be watching. True, it might be the traditional \"clothing style\" of the African (?) Indians, but... I think partial nudity should give a movie an R rating. I haven't seen the movie recently, but I guess otherwise, it was alright."
+        },
+        {
+          "label": "positive",
+          "text": "This is an entertaining look at the Gospel as presented by Johnny Cash (adorned in black, of course) who sings a lot and narrates a bit also. If you like Johnny Cash, this film is quite enjoyable. Also note the blonde depiction of Jesus in this work...just for fun, try to think of five Jewish men who have blonde hair...? Anyway, its a fun presentation of the greatest and most important story of all."
+        },
+        {
+          "label": "negative",
+          "text": "This is absolutely the worst trash I have ever seen. When I saw it in the theater (arghhh!), it took 15 full minutes before I realized that what I was seeing was the feature, not a sick joke!"
+        },
+        {
+          "label": "positive",
+          "text": "Wizards of the Lost Kingdom is a movie about a young prince (Simon) who is banished from his kingdom due to his father (the king) being killed by the cliche \"evil adviser\". This movie's about Simon's adventures. The special effects, plot, acting, and generally everything about this movie is BAD. However, it's so bad that it's funny. You will keep watching this movie simply because it's so bad it's funny, and, like the other reviewer of the movie said, it's so bad it's good."
+        },
+        {
+          "label": "negative",
+          "text": "....shut it off. The prologue with Fu Manchu's birthday, and the opening credits of the assassins training, is amusing. Then it drops off faster than hair sprayed with Neat. Look for a cameo by Cato in the beginning, with a figurative wink at the audience."
+        },
+        {
+          "label": "positive",
+          "text": "David Lynch's new short is a very \"Lynchian\" piece, full of darkness, tension, silences, discreet but very textured background music, and features again two beautiful actresses, a blonde and a brunette, a recurrent theme in his work. Both characters create a very intriguing slave-mistress relationship that could be seen as a direct follow up to the same kind of relationship featured in Mulholland Dr. Beautiful. For Lynch fan's."
+        }
+      ]
+    },
+    "1": {
+      "accuracy": 0.9100582212407147,
+      "positive_share": 0.503111824934752,
+      "label_mass": 0.9944113622801152,
+      "n": 4981,
+      "seconds": 61.8,
+      "seconds_per_1k": 12.4,
+      "gpu_memory_gb": 2.72,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Too bad Chuck Norris has gone to TV. He made some good movies before he hit TV. This is a typical TV movie intended to pass the time. Unfortunately it wastes Chuck's talent as an actor. I hope he returns to the big screen some day."
+        },
+        {
+          "label": "positive",
+          "text": "A typical Clausen film, but then again not typical. Clausen writes, directs and play one of the leading roles. This is really a great film about normal people living normal lives trying to make the best of it. The 4 primary actors were fantastic. Fritz Helmut was convincing. You believe that he really is sick. Sonja Richter plays a nurse that really is an actor, but it turns out that she is the best nurse to take care of the old man. Everybody has problems and those who nobody believes in ends up being happy. But nothing good comes easy, they have to fight to win their life and love."
+        },
+        {
+          "label": "negative",
+          "text": "Because IT IS, that's why! This is the same jealous-daughter-kills-people flick we've seen a billion times. Rosanna Arquette makes anything worth watching, and Mandy Schaffer's brief nude scene (after teasing via scantily clad attire throughout the film) at the end almost make this trite blarney worthwhile, but not quite. * out of ****"
+        },
+        {
+          "label": "positive",
+          "text": "This movie makes me want to fall in love all over again!I am naming my next daughter \"Adelaide\". Just so that someone who sings like Ol Blue eyes can swoon her one day, and feel the butterflies I felt hearing it sung, and it wasn't even to me! I give it a 9/10"
+        },
+        {
+          "label": "negative",
+          "text": "Well here I go with another B industry movie. It's sad enough to see some badly made films but I don't care if a B industry or C industry produces the film. Show some effort in your work. The characters are really bad. The acting isn't in question in this one (surprise), but plot is. How can a tight-knit squad witness two of their fellow soldiers butchered, and then go on as if nothing happened. What sickened me was how the writer even threw in the remaining members a scene where they joke about how nice the doctor's ass was. Give me a break."
+        },
+        {
+          "label": "positive",
+          "text": "The makers of this fine film did a terrific job of getting you involved with the characters,as they suffered through this horrible ordeal.The horrific scene in the woods was done so superbly that you forget that these men were just actors,playing parts.I have never gotten so immersed in a film as I have this one.Burt Reynolds and Jon Voight were never better on screen,as well as fine performances by Ned Beatty,Ronny Cox,Bill McKinney,and though he appeared only briefly,James Dickey,the man who authored the book upon which the film is based,as the sheriff of Aintry.It is somewhat disturbing,and kids,of course,should be shielded from it,but this is great,dramatic cinema."
+        },
+        {
+          "label": "negative",
+          "text": "Dreadful acting. A thinly veiled attempt to slam those on the left side of the aisle. Women are subjugated and revolve around men. Tom Selleck shows his acting range from A to B."
+        },
+        {
+          "label": "positive",
+          "text": "This is an extremely-powerful based-on-a-true story film that can be infuriating to watch. I say that because how brutal a hounding press can be to people, in this case an innocent Australian couple charged with killing their baby. Meryl Streep received a lot of recognition for her performance when this film came out but I thought Sam Neill was just as good. Let's just say they both were excellent but the role was little harder for Streep because she had to learn an Australian accent. (She learned it so well I had trouble understanding her in parts.) Without giving anything away, all I can say is this movie will wear you out emotionally."
+        }
+      ]
+    },
+    "2": {
+      "accuracy": 0.9130696647259586,
+      "positive_share": 0.4872515559124674,
+      "label_mass": 0.9957131144273379,
+      "n": 4981,
+      "seconds": 57.9,
+      "seconds_per_1k": 11.6,
+      "gpu_memory_gb": 2.72,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Buford's Beach Bunnies gives B-grade T&A films a bad name. As a fan of the genre, I was appalled to find little attempt being made to exploit the young actresses talents. I refer specifically to the distinct lack of nudity and simulated sex scenes. What are the next generation of sad teenage boys watching this on late night TV supposed to think?"
+        },
+        {
+          "label": "positive",
+          "text": "This movie will always be a Broadway and Movie classic, as long as there are still people who sing, dance, and act."
+        },
+        {
+          "label": "negative",
+          "text": "Written by the excellent McGovern and directed by Frears this film was a slight disappointment. It seemed too short. It spent far too long creating the Hovis atmosphere, and laughing at the Catholic demands. Then very quickly you have the fascist and socialists vying for the family's attention, and the terrible conclusion. Still my wife thought Liam was cute."
+        },
+        {
+          "label": "positive",
+          "text": "I borrowed (slightly modified) title from some other comment. I have to say, that as i usually don't like relationship series, I really did liked this one. Great characters, interesting and not clich\u00e9 story, good acting, good and again not clich\u00e9 (which in case of dialogs is rather rare) dialogs ... It is really interesting, how the characters cross paths with each other, and sometimes knowingly, sometimes more or less at random influence each others lives. But unfortunately, as we say in our country - do you know how do you recognize a good US series? It is the one that got canceled before the end of the first season. Sure, it isn't always true, but ..."
+        },
+        {
+          "label": "negative",
+          "text": "The movie was disappointing. The book was powerful. The views and the learning of Little Tree were powerfully portrayed in the book. The movie just coasted along and finally dribbled away. Still a nice tale for kids."
+        },
+        {
+          "label": "positive",
+          "text": "Along with Fernando Fragata, Jo\u00e3o M\u00e1rio Grilo, Abi Feij\u00f3, Leonel Vieira, \u00e9tc...(other commercial directors), Diamantino Costa is one of the best Portuguese Directors; \"O Lampi\u00e3o da Estrela\" was his (Diamantino Costa) First movie, before he made several successful commercials. This title is starred by one of the best Portuguese comedians of all times, Herman Jos\u00e9 and Jos\u00e9 Pedro Gomes are great. Its a very funny movie!! (28/07/2000) BOA SORTE DIAMANTINO..."
+        },
+        {
+          "label": "negative",
+          "text": "I was thrilled to watch this movie expecting it to be the sequel to the cult classic \"Private Lessons\" which portrays the dream of any male teenager. \"Private Lessons II\" has NOTHING to do with the title I mention. It's just a regular soft-core Cinemax flick that won't make a change in your life. There's just one hot sex scene in a rooftop but that's it. I watched this a long time ago but believe me, this is just a regular boring soft core flick. The women are hot but that's not enough to rent or buy the movie. My advice is to watch this only if it airs on cable."
+        },
+        {
+          "label": "positive",
+          "text": "Atlantis was much better than I had anticipated. In some ways it had a better story than come of the other films aimed at a higher age. Although this film did demand a solid attention span at times. It was a great film for all ages. I noticed some of the younger audience expected a comedy but got an adventure. I think everyone is tired of an endless parade of extreme parodies. A lot of these kids have seen nothing but parodies. After a short time everyone seemed very intensely watching Atlantis."
+        }
+      ]
+    },
+    "3": {
+      "accuracy": 0.9182895001003815,
+      "positive_share": 0.493876731580004,
+      "label_mass": 0.9860840347535494,
+      "n": 4981,
+      "seconds": 59.4,
+      "seconds_per_1k": 11.9,
+      "gpu_memory_gb": 2.72,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Historically accurate? Hmm... Perhaps... if you squint, and light falls upon the subject just-so. But core accuracy is no compensation for a dismal, patchy and inconsistent plot, reams of cardboard dialogue and an unsatisfying conclusion. The principal characters are merely characterizations; embarrassing stereotypes that range from the 'enigmatic and noble' American Indians through to the 'stuffy but sadistic' British officers. A wretched and unworthy rendition of a fascinating period in American history. I want my money back."
+        },
+        {
+          "label": "positive",
+          "text": "While this movie has many flaws, it is in fact a fun '80s movie. Eddie Murphy peaks during his 80's movies here. While his character is indistinguishable from earlier movies, his timing is almost flawless with perfect partners and foils. Couple this with the hypnotic beauty of Charlotte Lewis, this makes for a fun rainy day action-comedy flick."
+        },
+        {
+          "label": "negative",
+          "text": "What a snore-fest. Of all the bits of nostalgia that Hollywood has decided to remake and update, this is by far one of the most pointless. This was a totally pointless show in the first place, and we REALLY don't need a 'modern' update. Never mind the bigotry and sexism inherent in the system from the beginning, so many advances have been made, socially, since the show ran that the entire point of the show (if it ever had one) has been lost. Also, what is the point of having a character named Boss Hogg if he's NOT overweight?"
+        },
+        {
+          "label": "positive",
+          "text": "In Black Mask, Jet Li plays a bio-engineered super-killer turned pacifist, who has to fight against other super-killers. Bad plot, bad sfx(60 million dollar budget), but the fighting scenes were excellent! Jet Li is the greatest martial-arts star alive!"
+        },
+        {
+          "label": "negative",
+          "text": "That's not the sound of bees, that's the effect induced by watching this extremely long, extremely boring, badly acted movie. How I ever made it through all 3 1/2 hours without falling asleep I'll never know. The plot is simple...3 thoroughly unlikable morons talk about sex for 3 1/2 hours. And you thought Rohmer was deadly. This is even worse, if that's possible. > I must really be a masochist if I could watch this entire movie without turning it off...or killing someone."
+        },
+        {
+          "label": "positive",
+          "text": "it's a lovely movie ,it deeply reflects the Chinese underground bands' current lives. if you chinese culture ,traditionaled rock n roll music, there you go, i will highly recommend this one .but one thing i am wondering is whether this movie has been showed in Mainland ? i sorta doubt it ,:D"
+        },
+        {
+          "label": "negative",
+          "text": "What a terrible film. It starts well, with the title sequence, but that's about as good as it gets. The movie is something about rats turning into monsters and going on a killing spree. The acting isn't so much poor, but the script is pointless and the film isn't even scary despite the atmospheric music. It really is amazing that some group cobbled together this bag of rubbish and thought it would make a good film. It isn't a good film. It's trash, and I urge you not to waste a minute of your life on it! One out of ten."
+        },
+        {
+          "label": "positive",
+          "text": "this was the best bonnie and clyde movie i have seen. it has more accurate accounts of what happened and while it doesnt glorify their crimes it casts the pair in a normal light. i give this movie a 10. it has great actors,realistic scenes and excellent writers."
+        }
+      ]
+    },
+    "4": {
+      "accuracy": 0.9188755020080321,
+      "positive_share": 0.5030120481927711,
+      "label_mass": 0.9941046554400739,
+      "n": 4980,
+      "seconds": 74.2,
+      "seconds_per_1k": 14.9,
+      "gpu_memory_gb": 2.73,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I'm a sucker for a good romance, but this one doesn't qualify as either good or a romance. I had the plot nailed down before the credits were through. With such poor dialog, plot and character development, I suggest investing your hour and a half elsehere. I had to rush out and rent Serendipity for the third time so I could get the bad taste of this one out of my mouth."
+        },
+        {
+          "label": "positive",
+          "text": "Domestic Import was a great movie. I laughed the whole time. It was funny on so many levels from the crazy outfits to the hilarious situations. The acting was great. Alla Korot, Larry Dorf, Howard Hesseman, and all the others did an awesome job. Because it is an independent film written by a first-time writer, it doesn't have the clich\u00e9s that are expected of other comedies, which was such a relief. It was a unique and interesting and you fall in love with the characters and the heart-warming story. I heard it was based on a true story? If so, then that is hilarious (and amazing!). I highly recommend this movie."
+        },
+        {
+          "label": "negative",
+          "text": "note to George Litman, and others: the Mystery Science Theater 3000 riff is \"I don't think so, *breeder*\". my favorite riff is \"Why were you looking at his 'like'?\", simply for the complete absurdity. that, and \"Right well did not!\" over all, I would say we must give credit to the MST3K crew for trying to ridicule this TV movie. you really can't make much fun of the dialog; Bill S was a good playwright. on the other hand, this production is so bad that even he would disown it. a junior high school drama club could do better. I would recommend that you buy a book and read 'Hamlet'."
+        },
+        {
+          "label": "positive",
+          "text": "Visually stunning and full of Eastern Philosophy, this amazing martial arts fantasy is brought to you by master director Tsui Hark, the man behind some of the best films Hong Kong cinema has produced. The special effects are beautiful and imaginative. The plot is a bit on the cerebral side, but is a refreshing change from films that treat their audience as if they were morons. If thinking is not your forte, however, this may not be your movie. Maybe you should go see the latest from the Hollywood studio's no brain club, but if you are looking for something more, he's where you will find it."
+        },
+        {
+          "label": "negative",
+          "text": "This film (along with Rinne) are minor gems amongst the retread homage pics that have passed for horror movies so far at the 8FTDF \"HorrorFest.\" And, yes, that's faint praise indeed. 'Cause there's not much worse in filmdom than would-be auteurs who think atmosphere is a substitute for a coherent plot. And that's all you get with The Abandoned. This is a film that was made almost entirely in the directors head. Sure, it would have been nice if he'd transfered it to film, but this happened instead. It's a very pretty film with a few genuine scares, but the last reel is strictly for the latte slurping cineaste crowd."
+        },
+        {
+          "label": "positive",
+          "text": "The premise may seem goofy, but since Murphy's character doesn't take it seriously, it helps ease the audience into this mix of mysticism and modern-day hard-boiled child abduction. Excellent cast, particularly Charles Dance and Charlotte Lewis, and Murphy is at the height of his 80's peak in comedy/action. There's also some great F/X, a very surreal dream sequence, and a fairly original plot. Often overlooked in the pantheon of Murphy flicks, but this one is worth a look."
+        },
+        {
+          "label": "negative",
+          "text": "Sloppily directed, witless comedy that supposedly spoofs the \"classic\" 50s \"alien invasion\" films, but really is no better than them, except of course in the purely technical department (good makeup effects). And any spoof that is worse than its target is doomed to fail (\"Casino Royale\", \"Our Man Flint\" are worse than almost any James Bond movie). After two hours of hearing the screeching voices of the aliens, you'll be begging for some peace and quiet. (*1/2)"
+        },
+        {
+          "label": "positive",
+          "text": "This is a great movie! Most of us have seen Jurassic Park, where the Chaos Theory is summarized by telling about a butterfly's wings, causing a tornado on the other side of the planet. Well, Bug is all about that (or at least something, don't worry this is no spoiler) I'm definitely not a religious type and don't believe in pre-destined stuff, fate, etc, but this movie surely makes you wonder if coincidence really exists... further more, the acting and camera are excellent too, another prove that it's still possible to make a good movie without a zillion bucks"
+        }
+      ]
+    }
+  },
+  "mean_accuracy": 0.9155157147360773,
+  "std_accuracy": 0.003402418214794942
+}

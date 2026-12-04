@@ -1,0 +1,162 @@
+{
+  "setting": "plain_k4_neg_first_seed0",
+  "args": {
+    "instruction": "plain",
+    "k": 4,
+    "order": "neg_first",
+    "seed": 0,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.9144750050190725,
+      "positive_share": 0.4898614735996788,
+      "label_mass": 0.9933195668658777,
+      "n": 4981,
+      "seconds": 44.5,
+      "seconds_per_1k": 8.9,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I thought it would at least be aesthetically beautiful. It was slow, pretentious, and boring. I almost fell asleep. There are some decent songs, but there is this one song at the end which is just some guy yelling out \"Yaowwww!\" while someone taps randomly on a wooden object. That being said, there are some pretty songs, but it's not worth seeing hte movie over. Go on itunes (they have the album), preview it, and choose the good ones. Half the movie is some guy making tea. Well, that's a slight exaggeration. But you'll see what I mean if you see it. That being said: DON'T SEE IT!"
+        },
+        {
+          "label": "negative",
+          "text": "I don't think this movie was rated correctly. I took my copy and blacked out the PG rating and wrote down R. I would NOT recommend this for anyone under 17 or 18, whatever the R limit is. Why? It contains a scene in the jungle with several topless Indian women. I don't know about you, but that's not something for little children to be watching. True, it might be the traditional \"clothing style\" of the African (?) Indians, but... I think partial nudity should give a movie an R rating. I haven't seen the movie recently, but I guess otherwise, it was alright."
+        },
+        {
+          "label": "positive",
+          "text": "There are not many movies around that have given me a feeling like Stardust did all throughout the course of the film. As magically fairy-tale-like as The Princess Bride, Stardust is most definitely the most wonderful fantasy spectacle of the 2000's as well as the 1990's. Exciting, hilarious and equipped with wonderful imagery as well as unforgettable characters, Michelle Pfeiffer and Robert DeNiro's especially, I challenge anyone to watch this movie without a smile. From the first ten minutes of the film you know perfectly well how it will end, but it is the journey and not the destination that enthralls the viewer from start to finish. Ten stars, and not a decimal less."
+        },
+        {
+          "label": "positive",
+          "text": "This is an entertaining look at the Gospel as presented by Johnny Cash (adorned in black, of course) who sings a lot and narrates a bit also. If you like Johnny Cash, this film is quite enjoyable. Also note the blonde depiction of Jesus in this work...just for fun, try to think of five Jewish men who have blonde hair...? Anyway, its a fun presentation of the greatest and most important story of all."
+        }
+      ]
+    },
+    "1": {
+      "accuracy": 0.9092551696446497,
+      "positive_share": 0.5131499698855652,
+      "label_mass": 0.996007900093483,
+      "n": 4981,
+      "seconds": 34.3,
+      "seconds_per_1k": 6.9,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Too bad Chuck Norris has gone to TV. He made some good movies before he hit TV. This is a typical TV movie intended to pass the time. Unfortunately it wastes Chuck's talent as an actor. I hope he returns to the big screen some day."
+        },
+        {
+          "label": "negative",
+          "text": "Because IT IS, that's why! This is the same jealous-daughter-kills-people flick we've seen a billion times. Rosanna Arquette makes anything worth watching, and Mandy Schaffer's brief nude scene (after teasing via scantily clad attire throughout the film) at the end almost make this trite blarney worthwhile, but not quite. * out of ****"
+        },
+        {
+          "label": "positive",
+          "text": "A typical Clausen film, but then again not typical. Clausen writes, directs and play one of the leading roles. This is really a great film about normal people living normal lives trying to make the best of it. The 4 primary actors were fantastic. Fritz Helmut was convincing. You believe that he really is sick. Sonja Richter plays a nurse that really is an actor, but it turns out that she is the best nurse to take care of the old man. Everybody has problems and those who nobody believes in ends up being happy. But nothing good comes easy, they have to fight to win their life and love."
+        },
+        {
+          "label": "positive",
+          "text": "This movie makes me want to fall in love all over again!I am naming my next daughter \"Adelaide\". Just so that someone who sings like Ol Blue eyes can swoon her one day, and feel the butterflies I felt hearing it sung, and it wasn't even to me! I give it a 9/10"
+        }
+      ]
+    },
+    "2": {
+      "accuracy": 0.9130696647259586,
+      "positive_share": 0.5037141136318009,
+      "label_mass": 0.9958295458843612,
+      "n": 4981,
+      "seconds": 33.5,
+      "seconds_per_1k": 6.7,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Buford's Beach Bunnies gives B-grade T&A films a bad name. As a fan of the genre, I was appalled to find little attempt being made to exploit the young actresses talents. I refer specifically to the distinct lack of nudity and simulated sex scenes. What are the next generation of sad teenage boys watching this on late night TV supposed to think?"
+        },
+        {
+          "label": "negative",
+          "text": "Written by the excellent McGovern and directed by Frears this film was a slight disappointment. It seemed too short. It spent far too long creating the Hovis atmosphere, and laughing at the Catholic demands. Then very quickly you have the fascist and socialists vying for the family's attention, and the terrible conclusion. Still my wife thought Liam was cute."
+        },
+        {
+          "label": "positive",
+          "text": "This movie will always be a Broadway and Movie classic, as long as there are still people who sing, dance, and act."
+        },
+        {
+          "label": "positive",
+          "text": "I borrowed (slightly modified) title from some other comment. I have to say, that as i usually don't like relationship series, I really did liked this one. Great characters, interesting and not clich\u00e9 story, good acting, good and again not clich\u00e9 (which in case of dialogs is rather rare) dialogs ... It is really interesting, how the characters cross paths with each other, and sometimes knowingly, sometimes more or less at random influence each others lives. But unfortunately, as we say in our country - do you know how do you recognize a good US series? It is the one that got canceled before the end of the first season. Sure, it isn't always true, but ..."
+        }
+      ]
+    },
+    "3": {
+      "accuracy": 0.9200963661915278,
+      "positive_share": 0.4876530817104999,
+      "label_mass": 0.9941637285713378,
+      "n": 4981,
+      "seconds": 41.8,
+      "seconds_per_1k": 8.4,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Historically accurate? Hmm... Perhaps... if you squint, and light falls upon the subject just-so. But core accuracy is no compensation for a dismal, patchy and inconsistent plot, reams of cardboard dialogue and an unsatisfying conclusion. The principal characters are merely characterizations; embarrassing stereotypes that range from the 'enigmatic and noble' American Indians through to the 'stuffy but sadistic' British officers. A wretched and unworthy rendition of a fascinating period in American history. I want my money back."
+        },
+        {
+          "label": "negative",
+          "text": "What a snore-fest. Of all the bits of nostalgia that Hollywood has decided to remake and update, this is by far one of the most pointless. This was a totally pointless show in the first place, and we REALLY don't need a 'modern' update. Never mind the bigotry and sexism inherent in the system from the beginning, so many advances have been made, socially, since the show ran that the entire point of the show (if it ever had one) has been lost. Also, what is the point of having a character named Boss Hogg if he's NOT overweight?"
+        },
+        {
+          "label": "positive",
+          "text": "Simple-minded but good-natured drive-in movie about a simple-minded but good-natured high school graduate who has dreams of owning the coolest custom van in the world to use as his \"ballroom\". Bobby, our hero, spends his entire savings to acquire the vehicle of his dreams. Joint sharing and love making quickly commence with girls Bobby has picked up at the local pizza parlor, but he finds out much responsibility, danger and heartache come with being the owner of such a mechanical marvel. The Van is a guilty pleasure of mine. It captures the laid back mid 70's mood and has enough unintentional humor to put it into the \"so bad it's good\" category."
+        },
+        {
+          "label": "positive",
+          "text": "Normally I don't like series at all. They're all to predictable and they tend to become boring and dull very fast. These series however, are well played, the story follows through all episodes and even if you miss one, the story will still be catching your mind. The episodes are all filmed on a hospital and takes you further and further in to the mysteries of dark and old secrets that lies just beneath the surface of the mighty hospital."
+        }
+      ]
+    },
+    "4": {
+      "accuracy": 0.9138554216867469,
+      "positive_share": 0.4863453815261044,
+      "label_mass": 0.9953204285308539,
+      "n": 4980,
+      "seconds": 42.0,
+      "seconds_per_1k": 8.4,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I'm a sucker for a good romance, but this one doesn't qualify as either good or a romance. I had the plot nailed down before the credits were through. With such poor dialog, plot and character development, I suggest investing your hour and a half elsehere. I had to rush out and rent Serendipity for the third time so I could get the bad taste of this one out of my mouth."
+        },
+        {
+          "label": "negative",
+          "text": "note to George Litman, and others: the Mystery Science Theater 3000 riff is \"I don't think so, *breeder*\". my favorite riff is \"Why were you looking at his 'like'?\", simply for the complete absurdity. that, and \"Right well did not!\" over all, I would say we must give credit to the MST3K crew for trying to ridicule this TV movie. you really can't make much fun of the dialog; Bill S was a good playwright. on the other hand, this production is so bad that even he would disown it. a junior high school drama club could do better. I would recommend that you buy a book and read 'Hamlet'."
+        },
+        {
+          "label": "positive",
+          "text": "Atlantis is probally the best Disney movie that i have seen in years. It has great action scene, magic, an intelligent and weel written script. Atlantis, brings back the magic of the Disney Classics such as \"The Lion King\" or \"Alladin\". After Seeing this one i'm sure that this year summer blockbusters season will be great. I recommend to you all, \"Alantis : The Lost Empire is like a breath of inspiration. 9 out of 10"
+        },
+        {
+          "label": "positive",
+          "text": "Domestic Import was a great movie. I laughed the whole time. It was funny on so many levels from the crazy outfits to the hilarious situations. The acting was great. Alla Korot, Larry Dorf, Howard Hesseman, and all the others did an awesome job. Because it is an independent film written by a first-time writer, it doesn't have the clich\u00e9s that are expected of other comedies, which was such a relief. It was a unique and interesting and you fall in love with the characters and the heart-warming story. I heard it was based on a true story? If so, then that is hilarious (and amazing!). I highly recommend this movie."
+        }
+      ]
+    }
+  },
+  "mean_accuracy": 0.9141503254535911,
+  "std_accuracy": 0.0034836235017924287
+}

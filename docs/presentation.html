@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMDB Sentiment with LLMs</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
+<style>* { margin: 0 } html { background:#d9d6cf }
+body { font: 32px/1.2 sans-serif; margin: 0 }
+section { width: 1920px; height: 1080px; overflow: hidden; box-sizing: border-box; position: relative }
+aside { display: none }
+h1{font-size:96px;font-weight:600} h2{font-size:64px;font-weight:600} h3{font-size:44px;font-weight:600}
+table { width: 100%; border-collapse: collapse }
+th, td { padding: .35em .6em; text-align: left; border-bottom: 1px solid rgba(128,128,128,.35) }
+.deck { display:flex; flex-direction:column; align-items:center; gap:24px; padding:24px 0 }
+.frame { width:1920px; height:1080px; transform-origin: top left; box-shadow:0 4px 24px rgba(0,0,0,.18) }
+</style>
+<style>/* Editorial research deck: warm paper, ink, one teal accent that always means "Qwen + LoRA" (or the chosen setting).
+   Scale: 120 / 72 / 44 / 32 / 24. Serif (Instrument Serif) for titles and figures, Inter for everything else. */
+:root {
+  --paper: #f5f3ee; --card: #fcfbf8; --rule: #e3e1db; --track: #e6e3dc;
+  --ink: #16212b; --body: #4a5560; --muted: #5f6872;
+  --teal: #0b5d63; --teal-tint: #e1eded;
+  --coral1: #f6dcd3; --coral2: #edb7a6; --coral3: #e0907a;
+  --night: #12202a; --night-card: #1a2b36; --night-rule: #33495a;
+  --night-ink: #eef0ec; --night-body: #b6c2c8; --teal-light: #6fc1bc; --coral-light: #e89a82;
+}
+section { background: var(--paper); color: var(--ink); font-family: 'Inter', Arial, sans-serif; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 56px; box-sizing: border-box; }
+section.dark { background: var(--night); color: var(--night-ink); }
+
+/* header */
+.head { display: flex; flex-direction: column; gap: 14px; }
+.eyebrow { font-size: 24px; font-weight: 600; letter-spacing: 3px; color: var(--teal); }
+.dark .eyebrow { color: var(--teal-light); }
+.title { font-family: 'Instrument Serif', Georgia, serif; font-size: 72px; font-weight: 400; line-height: 1.05; letter-spacing: -0.5px; color: var(--ink); }
+.title i { color: var(--teal); }
+.dark .title { color: var(--night-ink); }
+.dark .title i { color: var(--teal-light); }
+
+/* footer band */
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1200px; font-size: 24px; color: var(--muted); }
+.pg { position: absolute; right: 128px; bottom: 64px; width: 120px; text-align: right; font-size: 24px; color: var(--muted); }
+.dark .foot, .dark .pg { color: var(--night-body); }
+
+/* body text */
+.h3 { font-size: 32px; font-weight: 600; line-height: 1.2; color: var(--ink); }
+.dark .h3 { color: var(--night-ink); }
+.txt { font-size: 24px; line-height: 1.45; color: var(--body); }
+.txt b { color: var(--ink); font-weight: 600; }
+.dark .txt { color: var(--night-body); }
+.dark .txt b { color: var(--night-ink); }
+.sub { font-size: 24px; line-height: 1.3; color: var(--muted); }
+.label { font-size: 24px; font-weight: 600; letter-spacing: 2px; color: var(--muted); }
+.fig { font-family: 'Instrument Serif', Georgia, serif; font-size: 72px; font-weight: 400; line-height: 1; color: var(--teal); }
+.fig.mid { font-size: 44px; color: var(--ink); }
+.fig.mid.hi { color: var(--teal); }
+
+/* layout helpers */
+.row { display: flex; gap: 96px; flex: 1; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 24px; }
+.stack { display: flex; flex-direction: column; gap: 8px; }
+.grow { flex: 1; }
+.rule-top { border-top: 2px solid var(--ink); padding-top: 20px; }
+
+/* slide 1: prompt card and next-word bars */
+.card { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 24px 32px; display: flex; flex-direction: column; gap: 6px; }
+.card .label { margin-top: 10px; }
+.card .first { margin-top: 0; }
+.card .txt { color: var(--ink); }
+.probs { display: flex; align-items: center; gap: 28px; }
+.prow { display: flex; align-items: center; gap: 16px; }
+.word { width: 130px; font-size: 24px; color: var(--ink); }
+.track { width: 280px; height: 26px; background: var(--track); border-radius: 4px; display: flex; overflow: hidden; }
+.fill { height: 26px; background: var(--teal); border-radius: 4px; }
+.fill.grey { background: #9aa1a8; }
+.val { width: 70px; font-size: 24px; font-weight: 600; color: var(--ink); }
+.val.hi { color: var(--teal); }
+.arrow { font-size: 32px; color: var(--muted); }
+.pill { font-size: 32px; font-weight: 600; color: var(--teal); background: var(--teal-tint); border-radius: 8px; padding: 6px 18px; }
+.strip { display: flex; gap: 40px; border-top: 2px solid var(--ink); padding-top: 20px; }
+.strip .stack { flex: 1; }
+
+/* slide 2: LoRA diagram */
+.lora { display: flex; align-items: center; gap: 28px; }
+.mat { display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 8px; }
+.mat.w { width: 180px; height: 180px; background: var(--track); }
+.mat.b { width: 44px; height: 180px; background: var(--teal); }
+.mat.a { width: 180px; height: 44px; background: var(--teal); }
+.mat .sym { font-family: 'Instrument Serif', Georgia, serif; font-size: 72px; line-height: 1; color: var(--ink); }
+.mat .tag { font-size: 24px; color: var(--muted); }
+.mat .on { font-size: 32px; font-weight: 600; color: #f5f3ee; }
+.op { font-family: 'Instrument Serif', Georgia, serif; font-size: 72px; color: var(--muted); }
+.mcol { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.mcap { font-size: 24px; color: var(--muted); }
+.nums { display: flex; gap: 48px; border-top: 2px solid var(--ink); padding-top: 24px; }
+.nums .stack { flex: 1; }
+
+/* slide 3: cost table */
+.cost { font-size: 24px; color: var(--ink); width: 100%; }
+.cost th { color: var(--muted); font-weight: 600; text-align: left; }
+.cost .r { text-align: right; }
+.cost td { white-space: nowrap; }
+.cost .hl { background: var(--teal-tint); color: var(--teal); }
+
+/* slide 4: robustness matrix */
+.matrix { display: grid; grid-template-columns: 200px 120px 120px 120px 488px 548px; column-gap: 8px; row-gap: 8px; align-items: center; }
+.span3 { grid-column: span 3; }
+.ph { display: flex; flex-direction: column; gap: 6px; align-self: end; }
+.matrix .ph { margin-bottom: 18px; }  /* room between the panel headers and the IMDB / Yelp / legend row */
+.pad { padding-left: 48px; }
+.sys { font-size: 24px; color: var(--ink); }
+.sys.hi { color: var(--teal); font-weight: 600; }
+.ch { font-size: 24px; color: var(--muted); text-align: center; }
+.cell { font-size: 24px; text-align: center; padding: 16px 0; border-radius: 6px; background: var(--track); color: var(--ink); }
+.cell.c1 { background: var(--coral1); }
+.cell.c2 { background: var(--coral2); }
+.cell.c3 { background: var(--coral3); }
+.cell.hi { color: var(--teal); font-weight: 600; }
+.bar { display: flex; align-items: center; gap: 12px; }
+.b { height: 30px; border-radius: 0 4px 4px 0; background: #9aa1a8; }
+.b.hi { background: var(--teal); }
+.b.thin { height: 22px; }
+.b.dk { background: #5f656c; }
+.b.lt { background: #c4c8cd; }
+.b.dk.hi { background: var(--teal); }
+.b.lt.hi { background: #86b9bc; }
+.bv { font-size: 24px; color: var(--ink); }
+.bv.hi { color: var(--teal); font-weight: 600; }
+.pair { display: flex; flex-direction: column; gap: 6px; }
+.legend { display: flex; gap: 28px; align-items: center; }
+.key { display: flex; align-items: center; gap: 10px; }
+.sw { width: 22px; height: 22px; border-radius: 3px; }
+
+/* slide 5: pipeline on night */
+.pipe { display: flex; align-items: center; gap: 20px; }
+.node { flex: 1; border: 1px solid var(--night-rule); border-radius: 12px; padding: 24px 20px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.node .h3 { text-align: center; }
+.node .sub { color: var(--night-body); text-align: center; }
+.node.model { background: #17393d; border-color: #2f6e70; }
+.outs { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+.out { border-radius: 10px; padding: 12px 16px; font-size: 24px; font-weight: 600; text-align: center; }
+.out.yes { background: #17393d; color: var(--teal-light); border: 1px solid #2f6e70; }
+.out.no { background: #3a2621; color: var(--coral-light); border: 1px solid #7a4536; }
+.dark .arrow { color: var(--night-body); }
+.ideas { display: flex; flex-direction: column; gap: 0; }
+.idea { display: flex; flex-direction: column; gap: 4px; padding: 18px 0; border-top: 1px solid var(--night-rule); }
+.idea .tag { font-size: 24px; color: var(--night-body); }
+.idea .name { font-family: 'Instrument Serif', Georgia, serif; font-size: 44px; line-height: 1.1; color: var(--night-ink); }
+.idea.pick .tag { color: var(--teal-light); font-weight: 600; }
+.idea.pick .name { color: var(--teal-light); }
+.why { display: flex; flex-direction: column; gap: 10px; }
+.why .h3 { color: var(--teal-light); }
+
+/* motion: the plain rules above are the finished look */
+.rise { animation: rise 600ms cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i, 0) * 120ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+</style>
+</head><body><div class="deck"><div class="frame"><section id="prompting">
+<div class="head">
+<p class="eyebrow">01 · PROMPTING QWEN2.5-0.5B-INSTRUCT</p>
+<h2 class="title">Zero-shot prompting beats the LSTM; <i>adding examples doesn’t help</i></h2>
+</div>
+<div class="row">
+<div class="col rise" style="width:700px; --i:1">
+<h3 class="h3">From prompt to label</h3>
+<div class="card">
+<p class="label first">SYSTEM</p>
+<p class="txt">Is this movie review negative or positive? Answer with one word.</p>
+<p class="label">USER</p>
+<p class="txt">Input: I didn’t like it… 3/10! Answer:</p>
+</div>
+<div class="probs">
+<div class="stack" style="gap:12px">
+<p class="label">NEXT-WORD PROBABILITY</p>
+<div class="prow"><p class="word">“negative”</p><div class="track"><div class="fill" style="width:266px"></div></div><p class="val hi">0.95</p></div>
+<div class="prow"><p class="word">“positive”</p><div class="track"><div class="fill grey" style="width:14px"></div></div><p class="val">0.05</p></div>
+</div>
+</div>
+<p class="txt">The larger probability is the answer. Nothing is generated, so every review gets a label, and sampling settings (T, top-p, top-k) never change it.</p>
+</div>
+<div class="col grow rise" style="--i:2">
+<h3 class="h3">Other LLMs, same 0-shot prompt</h3>
+<img src="figures/deck/llms.png" alt="0-shot validation accuracy per fold: Qwen2.5-0.5B 91.8%, Qwen2.5-1.5B 92.9%, Llama-3.2-1B 83.6%, SmolLM2-1.7B 83.8%" style="width:868px; height:372px; object-fit:contain">
+<div class="strip">
+<div class="stack"><p class="fig mid">91.5–91.8%</p><p class="sub">0, 2, 4 or 8 examples in the prompt</p></div>
+<div class="stack"><p class="fig mid">91.4–91.5%</p><p class="sub">any order of the 4 examples</p></div>
+<div class="stack"><p class="fig mid">91.2–92.4%</p><p class="sub">other wordings: “You are a film critic.” or label definitions</p></div>
+</div>
+</div>
+</div>
+<p class="foot"><a href="https://github.com/manossokorelis/sentiment-classification-llm-prompting-lora" style="color:inherit; text-decoration:none">Code on GitHub: sentiment-classification-llm-prompting-lora</a></p>
+<p class="pg">1 / 5</p>
+</section>
+</div><div class="frame"><section id="lora" style="padding-bottom:120px">
+<div class="head">
+<p class="eyebrow">02 · FINE-TUNING WITH LORA</p>
+<h2 class="title">LoRA trains <i>0.2% of the weights</i> and reaches 94.5%</h2>
+</div>
+<div class="row">
+<div class="col rise" style="width:820px; gap:28px; justify-content:space-between; --i:1">
+<h3 class="h3">A small learned update beside each frozen weight</h3>
+<div class="lora">
+<div class="mcol"><div class="mat w"><p class="sym">W</p><p class="tag">frozen</p></div><p class="mcap">pretrained Qwen</p></div>
+<p class="op">+</p>
+<div class="mcol"><div class="mat b"><p class="on">B</p></div><p class="mcap">d × r</p></div>
+<div class="mcol"><div class="mat a"><p class="on">A</p></div><p class="mcap">r × d</p></div>
+</div>
+<p class="txt">In every attention layer (q, k, v, o) only <b>A</b> and <b>B</b> are trained, with r = 8. B starts at zero, so training begins from the unchanged pretrained model. The saved adapter (A and B) is only 4.4 MB.</p>
+<div class="nums">
+<div class="stack"><p class="fig">0.2%</p><p class="sub">of Qwen’s weights are trained (1.1M of 494M)</p></div>
+<div class="stack"><p class="fig">17 MB</p><p class="sub">extra memory to train LoRA vs ~8 GB for full fine-tuning</p></div>
+<div class="stack"><p class="fig">3 min</p><p class="sub">approx. per fold on one A100, using 12 GB GPU memory</p></div>
+</div>
+</div>
+<div class="col grow rise" style="gap:8px; --i:2">
+<h3 class="h3">Accuracy vs. training data</h3>
+<img src="figures/deck/data.png" alt="Validation accuracy with 1k, 5k and all 20k training reviews: 92.4%, 93.3%, 94.5%" style="width:748px; height:215px; object-fit:contain">
+<table class="cost">
+<tr><th style="width:22%">reviews</th><th class="r" style="width:20%">accuracy</th><th class="r" style="width:31%">training per fold</th><th class="r" style="width:27%">GPU memory</th></tr>
+<tr><td>1k</td><td class="r">92.4 ± 0.2%</td><td class="r">10 s</td><td class="r">11.7 GB</td></tr>
+<tr><td>5k</td><td class="r">93.3 ± 1.0%</td><td class="r">44 s</td><td class="r">11.7 GB</td></tr>
+<tr class="hl"><td>all (~20k)</td><td class="r">94.5 ± 0.5%</td><td class="r">3.1 min</td><td class="r">12.1 GB</td></tr>
+</table>
+<div class="strip" style="margin-top:auto">
+<div class="stack"><p class="fig mid">94.5–94.8%</p><p class="sub">any r of 4, 8 or 16, same time and GPU memory</p></div>
+<div class="stack"><p class="fig mid">94.5–94.9%</p><p class="sub">1–3 epochs: 3–8 min per fold, same GPU memory</p></div>
+<div class="stack"><p class="fig mid">94.3–94.9%</p><p class="sub">lr from <span style="white-space:nowrap">1e-4</span> to <span style="white-space:nowrap">5e-4</span>, same time and GPU memory</p></div>
+</div>
+</div>
+</div>
+<p class="foot"><a href="https://github.com/manossokorelis/sentiment-classification-llm-prompting-lora" style="color:inherit; text-decoration:none">Code on GitHub: sentiment-classification-llm-prompting-lora</a></p>
+<p class="pg">2 / 5</p>
+<aside>17 MB: every weight that is trained needs 4 numbers on the GPU, each a 4-byte float: the weight itself, its gradient, and Adam's two moments (the running mean of the gradients and of their squares). That is 16 bytes per trained weight. LoRA trains only A and B: 1.1M weights x 16 bytes = 17 MB. Full fine-tuning would train all 494M: 494M x 16 bytes = 8 GB. The frozen weights need no gradient and no Adam state, only their value (the model itself, about 1 GB). The 12 GB used in training is mostly activations: backpropagation has to pass through the whole frozen model to reach A and B in every layer, so it keeps every layer's intermediate results for each review in the batch.</aside>
+</section>
+</div><div class="frame"><section id="compare">
+<div class="head">
+<p class="eyebrow">03 · ALL SYSTEMS SIDE BY SIDE</p>
+<h2 class="title">LoRA beats the LSTM by 5 points, <i>but needs a GPU</i></h2>
+</div>
+<div class="row">
+<div class="col rise" style="width:800px; gap:12px; --i:1">
+<div style="display:flex; padding-left:68px">
+<p class="label" style="width:246px; text-align:center">BASELINES</p>
+<p class="label" style="width:482px; text-align:center">LLMS</p>
+</div>
+<img src="figures/deck/systems.png" alt="Validation accuracy per run: MLP 88.2%, LSTM 89.1%, Qwen 0-shot 91.8%, Qwen 2-shot 91.5%, Qwen 4-shot 91.5%, Qwen LoRA 94.5%" style="width:800px; height:554px; object-fit:contain">
+</div>
+<div class="col grow rise" style="min-width:0; gap:14px; --i:2">
+<h3 class="h3">Accuracy vs. compute on one A100 GPU</h3>
+<table class="cost" style="font-size:22px">
+<tr><th>system</th><th class="r">accuracy</th><th class="r">training per fold</th><th class="r">predict 1k reviews</th><th class="r">GPU memory</th><th class="r">model size</th></tr>
+<tr><td>MLP</td><td class="r">88.2 ± 0.3%</td><td class="r">5 s</td><td class="r">&lt; 0.01 s</td><td class="r">10 MB</td><td class="r">0.3 MB</td></tr>
+<tr><td>LSTM</td><td class="r">89.1 ± 0.5%</td><td class="r">56 s</td><td class="r">0.07 s</td><td class="r">0.5 GB</td><td class="r">95 MB</td></tr>
+<tr><td>Qwen 0-shot</td><td class="r">91.8 ± 0.3%</td><td class="r">none</td><td class="r">3.3 s</td><td class="r">2.7 GB</td><td class="r">1 GB</td></tr>
+<tr><td>Qwen 2-shot</td><td class="r">91.5 ± 0.3%</td><td class="r">none</td><td class="r">5.6 s</td><td class="r">2.7 GB</td><td class="r">1 GB</td></tr>
+<tr><td>Qwen 4-shot</td><td class="r">91.5 ± 0.4%</td><td class="r">none</td><td class="r">8.3 s</td><td class="r">2.7 GB</td><td class="r">1 GB</td></tr>
+<tr class="hl"><td>Qwen LoRA</td><td class="r">94.5 ± 0.5%</td><td class="r">3 min</td><td class="r">2.5 s</td><td class="r">12 GB</td><td class="r">1 GB<br>+4.4 MB</td></tr>
+</table>
+<div style="display:grid; grid-template-columns:auto 1fr auto 1fr auto 1fr auto; align-items:center; row-gap:6px; margin-top:18px">
+<p style="grid-row:2; grid-column:1; font-size:22px; font-weight:600; white-space:nowrap; padding:8px 18px; border-radius:999px; background:var(--track); color:var(--ink)">MLP</p><div style="grid-row:2; grid-column:2; display:flex; align-items:center; padding:0 8px"><div style="flex:1; height:2px; background:var(--teal); opacity:.35"></div><div style="width:0; height:0; border-top:6px solid transparent; border-bottom:6px solid transparent; border-left:9px solid var(--teal); opacity:.6"></div></div><p style="grid-row:2; grid-column:3; font-size:22px; font-weight:600; white-space:nowrap; padding:8px 18px; border-radius:999px; background:var(--track); color:var(--ink)">LSTM</p><div style="grid-row:2; grid-column:4; display:flex; align-items:center; padding:0 8px"><div style="flex:1; height:2px; background:var(--teal); opacity:.35"></div><div style="width:0; height:0; border-top:6px solid transparent; border-bottom:6px solid transparent; border-left:9px solid var(--teal); opacity:.6"></div></div><p style="grid-row:2; grid-column:5; font-size:22px; font-weight:600; white-space:nowrap; padding:8px 18px; border-radius:999px; background:var(--track); color:var(--ink)">0-shot</p><div style="grid-row:2; grid-column:6; display:flex; align-items:center; padding:0 8px"><div style="flex:1; height:2px; background:var(--teal); opacity:.35"></div><div style="width:0; height:0; border-top:6px solid transparent; border-bottom:6px solid transparent; border-left:9px solid var(--teal); opacity:.6"></div></div><p style="grid-row:2; grid-column:7; font-size:22px; font-weight:600; white-space:nowrap; padding:8px 18px; border-radius:999px; background:var(--teal); color:#fff">LoRA</p>
+<p style="grid-row:1; grid-column:2; text-align:center; font-size:22px; font-weight:700; color:var(--teal)">+0.8 pts</p><p style="grid-row:1; grid-column:4; text-align:center; font-size:22px; font-weight:700; color:var(--teal)">+2.7 pts</p><p style="grid-row:1; grid-column:6; text-align:center; font-size:22px; font-weight:700; color:var(--teal)">+2.7 pts</p>
+<p style="grid-row:3; grid-column:2; align-self:start; text-align:center; margin:0 -24px; font-size:19px; line-height:1.3; white-space:nowrap; color:var(--muted)">11× training time</p><p style="grid-row:3; grid-column:4; align-self:start; text-align:center; margin:0 -24px; font-size:19px; line-height:1.3; white-space:nowrap; color:var(--muted)">needs a GPU,<br>47× slower prediction</p><p style="grid-row:3; grid-column:6; align-self:start; text-align:center; margin:0 -24px; font-size:19px; line-height:1.3; white-space:nowrap; color:var(--muted)">3 min training,<br>4× GPU memory</p>
+</div>
+</div>
+</div>
+<p class="foot"><a href="https://github.com/manossokorelis/sentiment-classification-llm-prompting-lora" style="color:inherit; text-decoration:none">Code on GitHub: sentiment-classification-llm-prompting-lora</a></p>
+<p class="pg">3 / 5</p>
+</section>
+</div><div class="frame"><section id="robust">
+<div class="head">
+<p class="eyebrow">04 · ROBUSTNESS · 200 REVIEWS PER TEST</p>
+<h2 class="title">LLMs hold up off IMDB; <i>LoRA changes its mind least</i></h2>
+</div>
+<div class="matrix rise" style="--i:1">
+<div></div>
+<div class="ph span3"><h3 class="h3">Domain shift</h3><p class="sub">accuracy (%); darker = bigger drop from IMDB</p></div>
+<div class="ph pad"><h3 class="h3">Paraphrases</h3><p class="sub">predictions that change when DIPPER rewrites the review</p></div>
+<div class="ph pad"><h3 class="h3">One opposite sentence</h3><p class="sub">accuracy lost when a sentence with the opposite sentiment is added</p></div>
+<div></div>
+<p class="ch">IMDB</p>
+<p class="ch">Yelp</p>
+<p class="ch">Rotten T.</p>
+<div></div>
+<div class="legend pad"><div class="key"><div class="sw" style="background:#5f656c"></div><p class="sub">at the start</p></div><div class="key"><div class="sw" style="background:#c4c8cd"></div><p class="sub">at the end</p></div></div>
+<p class="sys">MLP</p>
+<p class="cell">89.5</p>
+<p class="cell c1">80.0</p>
+<p class="cell c3">67.0</p>
+<div class="bar pad"><div class="b" style="width:334px"></div><p class="bv">11.5%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk" style="width:52px"></div><p class="bv">3.5%</p></div><div class="bar"><div class="b thin lt" style="width:52px"></div><p class="bv">3.5%</p></div></div>
+<p class="sys">LSTM</p>
+<p class="cell">86.0</p>
+<p class="cell">84.0</p>
+<p class="cell c2">74.0</p>
+<div class="bar pad"><div class="b" style="width:232px"></div><p class="bv">8.0%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk" style="width:180px"></div><p class="bv">12%</p></div><div class="bar"><div class="b thin lt" style="width:270px"></div><p class="bv">18%</p></div></div>
+<p class="sys">Qwen 0-shot</p>
+<p class="cell">94.5</p>
+<p class="cell">93.5</p>
+<p class="cell c2">80.0</p>
+<div class="bar pad"><div class="b" style="width:218px"></div><p class="bv">7.5%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk" style="width:142px"></div><p class="bv">9.5%</p></div><div class="bar"><div class="b thin lt" style="width:158px"></div><p class="bv">10.5%</p></div></div>
+<p class="sys">Qwen 2-shot</p>
+<p class="cell">95.0</p>
+<p class="cell">93.5</p>
+<p class="cell c1">88.0</p>
+<div class="bar pad"><div class="b" style="width:160px"></div><p class="bv">5.5%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk" style="width:98px"></div><p class="bv">6.5%</p></div><div class="bar"><div class="b thin lt" style="width:338px"></div><p class="bv">22.5%</p></div></div>
+<p class="sys">Qwen 4-shot</p>
+<p class="cell">94.0</p>
+<p class="cell">92.5</p>
+<p class="cell c1">85.5</p>
+<div class="bar pad"><div class="b" style="width:203px"></div><p class="bv">7.0%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk" style="width:98px"></div><p class="bv">6.5%</p></div><div class="bar"><div class="b thin lt" style="width:375px"></div><p class="bv">25%</p></div></div>
+<p class="sys hi">Qwen LoRA</p>
+<p class="cell hi">95.0</p>
+<p class="cell hi">95.5</p>
+<p class="cell c1 hi">85.5</p>
+<div class="bar pad"><div class="b hi" style="width:130px"></div><p class="bv hi">4.5%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk hi" style="width:52px"></div><p class="bv hi">3.5%</p></div><div class="bar"><div class="b thin lt hi" style="width:75px"></div><p class="bv hi">5%</p></div></div>
+</div>
+<p class="foot"><a href="https://github.com/manossokorelis/sentiment-classification-llm-prompting-lora" style="color:inherit; text-decoration:none">Code on GitHub: sentiment-classification-llm-prompting-lora</a></p>
+<p class="pg">4 / 5</p>
+</section>
+</div><div class="frame"><section id="abstain" class="dark">
+<div class="head">
+<p class="eyebrow">05 · AVOIDING ERRORS</p>
+<h2 class="title">Let the model say <i>“not sure”</i></h2>
+</div>
+<div class="pipe rise" style="--i:1">
+<div class="node"><p class="h3">Review</p></div>
+<p class="arrow">→</p>
+<div class="node model"><p class="h3">Qwen + LoRA</p></div>
+<p class="arrow">→</p>
+<div class="node"><p class="h3">p(positive)</p></div>
+<p class="arrow">→</p>
+<div class="node"><p class="h3">|p − 0.5| ≥ T ?</p></div>
+<p class="arrow">→</p>
+<div class="outs"><p class="out yes">yes: answer</p><p class="out no">no: “not sure”</p></div>
+</div>
+<div class="row" style="gap:96px">
+<div class="col grow rise" style="gap:36px; --i:2">
+<div class="why"><h3 class="h3">Feasible</h3><p class="txt">We already compute p(positive) to choose the label, so the rule <b>costs nothing extra</b>. No retraining: we only pick T on the training folds.</p></div>
+<div class="why"><h3 class="h3">Effective</h3><p class="txt">Mistakes should happen mostly when the model hesitates (<b>p near 0.5</b>), and the paraphrase and opposite-sentence tests create exactly such cases. The risk is a <b>confident mistake</b> on new kinds of text, so we calibrate p first.</p></div>
+</div>
+<div class="col rise" style="width:820px; gap:20px; --i:3">
+<div class="why"><h3 class="h3">Example: calibrate, then apply the rule</h3><p class="sub" style="color:#b6c2c8">With T = 0.2: “not sure” when p is between 0.3 and 0.7</p></div>
+<table style="font-size:24px; color:#eef0ec">
+<tr><th style="width:34%; color:#b6c2c8">review</th><th style="width:17%; color:#b6c2c8">correct</th><th style="width:23%; color:#b6c2c8">p before</th><th style="width:26%; color:#b6c2c8">p calibrated</th></tr>
+<tr><td>Great food, loved it</td><td>positive</td><td>0.98, right</td><td>0.88, right</td></tr>
+<tr style="background:#3a2621"><td>Nice staff, cold food</td><td>negative</td><td style="color:#e89a82">0.80, wrong</td><td style="color:#6fc1bc">0.67, not sure</td></tr>
+<tr><td>Best pizza in town</td><td>positive</td><td>0.95, right</td><td>0.81, right</td></tr>
+</table>
+<p class="txt">The model is <b>overconfident</b>: when it says 0.8, it is right only 6 times in 10. Calibration, fitted on the training folds, pulls p towards 0.5, so the second review gets <b>“not sure”</b> instead of a wrong answer.</p>
+</div>
+</div>
+<p class="foot"><a href="https://github.com/manossokorelis/sentiment-classification-llm-prompting-lora" style="color:inherit; text-decoration:none">Code on GitHub: sentiment-classification-llm-prompting-lora</a></p>
+<p class="pg">5 / 5</p>
+</section>
+</div></div><script>
+function fit(){var s=Math.min(1,(innerWidth-48)/1920);document.querySelectorAll('.frame').forEach(function(f){f.style.transform='scale('+s+')';f.style.marginBottom=(1080*(s-1))+'px';f.style.marginRight=(1920*(s-1))+'px';});}
+addEventListener('resize',fit);fit();
+</script></body></html>

@@ -1,0 +1,162 @@
+{
+  "setting": "plain_k4_interleaved_seed1",
+  "args": {
+    "instruction": "plain",
+    "k": 4,
+    "order": "interleaved",
+    "seed": 1,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.9192933145954627,
+      "positive_share": 0.5043164023288497,
+      "label_mass": 0.9972693038810044,
+      "n": 4981,
+      "seconds": 38.7,
+      "seconds_per_1k": 7.8,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I found the DVD version of this movie at a rummage sale. The basic premise is an affair between a teacher/coach a student. The acting is weak and the plot razor thin. This movie had all the depth and plot development of an adult film."
+        },
+        {
+          "label": "positive",
+          "text": "A brutally depressing script and some fine low-key performances by Peter Strauss and Pamela Reed and some good location shooting in Ohio power this fine TV movie about hard times in the rustbelt. As the mills close and the union jobs disappear, the blue-collar workers are threatened by everyone: management, owners, their wives and children. Strauss is completely believable in his role, and Pamela Reed is, as always, wonderful. See if you can recognize John Goodman before he put on weight. The heavy metal score -- was someone making a pun? -- is, at times, obtrusively annoying, but the cinematography by Frank Stanley is knockout, particularly the mill scenes."
+        },
+        {
+          "label": "negative",
+          "text": "This has got to be one of the worst movies I have ever seen. It is (I think) a story of a rebellious college basketball player, his tough-but-fair coach, his girlfriend, and a fellow student (played by Michael Margotta) who has continual nervous breakdowns. The story goes nowhere, there is zero character development, there is nobody to care about, and the performances, with the exception of Bruce Dern as the coach, are terrible. It is hard to believe how a talent like Jack Nicholson could direct such an awful movie. Make sure to avoid this turkey."
+        },
+        {
+          "label": "positive",
+          "text": "I saw this movie first on the Berlin Film Festival, and I had never seen Hong Kong cinema before. I felt like sitting in a roller coaster: the action was so quick, and there wasn't one boring moment throughout the film. It has martial arts, love, special effects and a fantastic plot. My favorite scene is when the Taoist drinks, sings and fights for himself - one of the many scenes which stress the extraordinary musical component of the movie. This film is a definite must!!"
+        }
+      ]
+    },
+    "1": {
+      "accuracy": 0.91407347922104,
+      "positive_share": 0.5147560730776952,
+      "label_mass": 0.9972816662624691,
+      "n": 4981,
+      "seconds": 44.7,
+      "seconds_per_1k": 9.0,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I think scarecrows are creepy, so it's a pity this movie doesn't make more of them. A bunch of robbers do an emergency parachute from a plane into a enormous field with scarecrows. One of them goes missing with the loot and so the rest chase him down while being set upon by inexplicably evil scarecrows. The acting is hammy and the scarecrows unimpressive (when they move). On the positive side, the director does get some suspense out of the static scarecrows. It is as Alfred Hitchcock says, \"A bomb under a table goes off, and that's surprise. We know the bomb is under the table but not when it will go off, and that's suspense.\""
+        },
+        {
+          "label": "positive",
+          "text": "Once again the two bickering professors must join together to save the lost world. The five members of the first expedition return (see The Lost World, 1992, for a list of actors). A man seeking oil brings a drilling crew to the plateau. Instead of striking oil they tap an underground volcano which threatens all life in the Lost World. The oil crew clash with the native people and the scientific expedition. Although the situation looks hopeless.... (I'm not going to tell you the ending)."
+        },
+        {
+          "label": "negative",
+          "text": "How can you gather this respectable cast of young British actors and come up with such a pile of filmic manure? Horrible script, annoyingly hectic camera, awfully edited, gruesomely badly acted. Only Rhys Ifans tries to fill his role with life. Another painful proof that \"different\" sometimes equals \"dreck\". Why do the money people fail to read the scripts beforehand? Do yourself a favour: spare yourself and do something else - like hitting a mallet onto your knees. It's less painful and more fun than this movie!"
+        },
+        {
+          "label": "positive",
+          "text": "A quiet, sweet and beutifully nostalgic movie on how it is to be confronted with old friends and surroundings from your youth with all that memories and the problems and sorrows of the present with you. A movie that makes you feel good. All the ingredients are here: old jelousy, rivalry, friendship and loyalty. Mischief, nightly fridge-raids and all the other fun stuff that we all remember from our summer camps. All the characters get the opportunity for a week to experience this again as the old camp-leader now is retiring and want to meet the children from the golden years of the camp. All of them are now in their thirties and in the middle of their careers."
+        }
+      ]
+    },
+    "2": {
+      "accuracy": 0.9118650873318611,
+      "positive_share": 0.4944790202770528,
+      "label_mass": 0.9963232234353714,
+      "n": 4981,
+      "seconds": 37.4,
+      "seconds_per_1k": 7.5,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Saw a trailer for this on another video, and decided to rent when it came out. Boy, was I disappointed! The story is extremely boring, the acting (aside from Christopher Walken) is bad, and I couldn't care less about the characters, aside from really wanting to see Nora's husband get thrashed. Christopher Walken's role is such a throw-away, what a tease!"
+        },
+        {
+          "label": "positive",
+          "text": "Although the beginning of the movie in New York takes too long, the movie is a must see for people who like this genre. When Hannah goes to Berlin to visit the older woman who helped her mother during the war, the movie gets much much better.The movie is a bit like The Pianist, can not really be compared."
+        },
+        {
+          "label": "negative",
+          "text": "The script is nice.Though the casting is absolutely non-watchable.No style. the costumes do not look like some from the High Highbury society. Comparing Gwyneth Paltrow with Kate Beckinsale I can only say that Ms. Beckinsale speaks British English better than Ms. Paltrow, though in Ms. Paltrow's acting lies the very nature of Emma Woodhouse. Mr. Northam undoubtedly is the best Mr. Knightley of all versions, he is romantic and not at all sharp-looking and unfeeling like Mr. Knightley in the TV-version. P.S.The spectator cannot see at all Mr. Elton-Ms. Smith relationship's development as it was in the motion version, so one cannot understand where was all Emma's trying of make a Elton-Smith match (besides of the portrait)."
+        },
+        {
+          "label": "positive",
+          "text": "I first saw this film about 11 years ago when my former college Accounting professor recommended it to me. I was amazed that a movie from 1968 could so coherently and hilariously portray computer crime. Maggie Smith is delightful and Ustinov plays the \"retro hacker\" perfectly. \"O Nolo Mio\"!!!!!"
+        }
+      ]
+    },
+    "3": {
+      "accuracy": 0.9176872114033326,
+      "positive_share": 0.4908652880947601,
+      "label_mass": 0.9968119066562358,
+      "n": 4981,
+      "seconds": 39.0,
+      "seconds_per_1k": 7.8,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "This movie looks like it was made for TV . For years I waited for some movie to be made about Rubin Carter, because I loved to see him box at the old MSG, and to see this movie was very disappointing.I have alot of respect for Mr Washington, but he was awful and boring.There is really nothing good to say about this movie except I did like the song."
+        },
+        {
+          "label": "positive",
+          "text": "When I saw the trailers I just HAD to see the film. And when I had, I kinda had a feeling that felt like unsatisfied. It was a great movie, don't get me wrong, but I think the great parts where already in the trailers, if you catch my drift. It went very fast and it rolled on, so I was never bored, and I enjoyed watching it. The humor was absolutely great. My first contact with a sloth (..or something like it)."
+        },
+        {
+          "label": "negative",
+          "text": "I have to admit I've caught this one a few times on the USA Network. There's just something about the, well, sheer stupidity of this flick which makes me want to watch it whenever it's on. Yes, you're right about the sub-par acting, the plot which only an seven year old could like, etc. But I can't help feeling sympathetic toward some of the actors. Then again, a few of these actors signed up for the even more atrocious sequel."
+        },
+        {
+          "label": "positive",
+          "text": "I didn't mind all the walking. People really did walk places back then. It loaned an air of authenticity to this period piece and some perspective on the technology of the Martians. I too was disappointed by the effects, in particular the \"Thunderchild\" scene, which I regard as one of the most exciting in the book. But I can't praise this film enough, for its faithfulness to Wells's story! It's about time. The actors are likable and the performances are charming. Also this film is very much worth seeing just to hear Jamie Hall's truly great musical score. It was interesting to see the same actor play both the writer and his brother in London."
+        }
+      ]
+    },
+    "4": {
+      "accuracy": 0.9164658634538153,
+      "positive_share": 0.5126506024096386,
+      "label_mass": 0.9967884920687082,
+      "n": 4980,
+      "seconds": 36.4,
+      "seconds_per_1k": 7.3,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "This film is the worst film I have ever seen. The story line is weak - I couldn't even follow it. The acting is high-schoolish. The sound track is irritating. The attempts at humor are not. The editing is horrible. The credits are even slow - I would be embarrassed to have my name associated with this waste of film. Don't waste your time even thinking about this attempt at acting."
+        },
+        {
+          "label": "positive",
+          "text": "\"A little nonsense now and then, is cherished by the wisest men.\" If you are too smart to watch this movie, then you are too smart to be alive. Wonderful romp, wonderful premise, period piece done with acute eye for detail. Walter Matthau, Meg Ryan, Tim Robbins - et al - just wonderful! Rent it, sit down, relax, take it in, smile a little. Enjoy yourself. Then, thank me."
+        },
+        {
+          "label": "negative",
+          "text": "I gave 1 to this film. I can't understand how Ettore Scola,one of the greater directors of Italian cinema, made a film like this, so stupid and ridiculous! All the stories of the people involved in the movie are unsubstantial,boring and not interesting. Too long,too boring. The only things I save in this movie are Giancarlo Giannini and Vittorio Gasmann. Hope that Scola will change radically themes and style in his next film."
+        },
+        {
+          "label": "positive",
+          "text": "I found this movie really funny because you have a youthful black comedian (Chris Rock) who dies and is sent back to earth in a mid-50's white mans body. He doesn't realize that his behavior should change and continues to act as he had before. He listens to rap music, sings along, and plays the stereotypical part of an urban black man. The real humor in this movie was watching the trouble that this behavior gets him into with the black community."
+        }
+      ]
+    }
+  },
+  "mean_accuracy": 0.9158769912011022,
+  "std_accuracy": 0.0026322219269542257
+}

@@ -1,0 +1,33 @@
+<section id="lora">
+<div class="head">
+<p class="eyebrow">02 · FINE-TUNING WITH LORA</p>
+<h2 class="title">LoRA trains <i>0.2% of the weights</i> and reaches 94.5%</h2>
+</div>
+<div class="row">
+<div class="col rise" style="width:820px; gap:28px; justify-content:space-between; --i:1">
+<h3 class="h3">A small learned update beside each frozen weight</h3>
+<div class="lora">
+<div class="mcol"><div class="mat w"><p class="sym">W</p><p class="tag">frozen</p></div><p class="mcap">pretrained Qwen</p></div>
+<p class="op">+</p>
+<div class="mcol"><div class="mat b"><p class="on">B</p></div><p class="mcap">d × r</p></div>
+<div class="mcol"><div class="mat a"><p class="on">A</p></div><p class="mcap">r × d</p></div>
+</div>
+<p class="txt">In every attention layer (q, k, v, o) only <b>A</b> and <b>B</b> are trained, with r = 8. B starts at zero, so training begins from the unchanged pretrained model. The saved adapter (A and B) is only 4.4 MB.</p>
+<div class="nums">
+<div class="stack"><p class="fig">0.2%</p><p class="sub">of Qwen’s weights are trained (1.1M of 494M)</p></div>
+<div class="stack"><p class="fig">17 MB</p><p class="sub">needed for gradients and Adam (A and B only), not ~8 GB</p></div>
+<div class="stack"><p class="fig">3 min</p><p class="sub">to train one fold on one A100, using 12 GB of GPU memory</p></div>
+</div>
+</div>
+<div class="col grow rise" style="gap:12px; --i:2">
+<h3 class="h3">Inner dimension r</h3>
+<img src="/_blob/ff02e9ce3ff3b750f30ba1f52791ba42" alt="Validation accuracy per run for r = 4, 8 and 16: 94.5%, 94.5%, 94.8%" style="width:748px; height:240px; object-fit:contain">
+<div style="height:28px"></div>
+<h3 class="h3">Number of training reviews</h3>
+<img src="/_blob/85c7ab8a53ab67d9effc3e49ba9cd91a" alt="Validation accuracy with 1k, 5k and all 20k training reviews: 92.4%, 93.3%, 94.5%" style="width:748px; height:240px; object-fit:contain">
+</div>
+</div>
+<p class="foot">Code on GitHub: sentiment-classification-llm-prompting-lora</p>
+<p class="pg">2 / 5</p>
+<aside>17 MB: every weight that is trained needs 4 numbers on the GPU, each a 4-byte float: the weight itself, its gradient, and Adam's two moments (the running mean of the gradients and of their squares). That is 16 bytes per trained weight. LoRA trains only A and B: 1.1M weights x 16 bytes = 17 MB. Full fine-tuning would train all 494M: 494M x 16 bytes = 8 GB. The frozen weights need no gradient and no Adam state, only their value (the model itself, about 1 GB). The 12 GB used in training is mostly activations: backpropagation has to pass through the whole frozen model to reach A and B in every layer, so it keeps every layer's intermediate results for each review in the batch.</aside>
+</section>

@@ -1,0 +1,162 @@
+{
+  "setting": "plain_k4_interleaved_seed2",
+  "args": {
+    "instruction": "plain",
+    "k": 4,
+    "order": "interleaved",
+    "seed": 2,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.9168841598072676,
+      "positive_share": 0.49909656695442683,
+      "label_mass": 0.9958748794348693,
+      "n": 4981,
+      "seconds": 47.9,
+      "seconds_per_1k": 9.6,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I wanted to see the movie because of an article in a film magazine. It wasn't a highly recommended one by the critic. The storyline is different and I am sure that it could have been a good movie if it was in right hands. Directing and acting were awful!! I had the feeling of watching a movie which was made a bunch of amateurs. Although the movie started promisingly, it got worse and worse. I think this is an unoriginal movie with awkward characters.. I still think that it is worth watching as I haven't seen films subjecting gay porn. Don't keep your expectations high though,then you will be very disappointed. * out of *****"
+        },
+        {
+          "label": "positive",
+          "text": "This movie is one exception of the rule that a sequel is worser than the original. Its comedy at its best. This movie is a fast action slapstick comedy where something seems to happened every second. At more than one occasion the entire audience laughed loudly at a joke. Its a big advantage to have seen the first movie but its not a requirement. G\u00f6ta kanal 2 also have the advantage of being a parody on the latest decades reality production TV series such as survivor (expediton: Robinson in Swedish) This is a Swedish movie for the Swedish audience. Thus don't see it if you aren't familiar with Sweden and its language. Otherwise: Have fun! Johan"
+        },
+        {
+          "label": "negative",
+          "text": "This, the direct-to-video death rattle of the Tremors series, features sixty inspired seconds (sawblade: you'll know it when you see it) and more tedium and filler than you can shake a stick at. Tremors 4 was obviously shot on a cripplingly low budget. That means they only had enough special effects mojo for three or four minutes of precious worm-on-human violence, tops. The lackluster, cliche-spouting cast and hackneyed writing ensure that the remaining hour and a half of the Tremors 4 experience feels at least fifteen thousand years long. Only hardcore Tremors fans will be able to sit through, much less enjoy this film. If you aren't among them- don't bother."
+        },
+        {
+          "label": "positive",
+          "text": "Simon Pegg plays a rude crude and often out of control celebrity journalist who is brought from England to work for a big American magazine. Of course his winning ways create all sorts of complications. Amusing fact based comedy that co stars Kristen Dunst (looking rather grown up), Danny Huston, and Jeff Bridges. It works primarily because we like Simon Pegg despite his bad behavior. We completely understand why Kristen Dunst continues to talk to him despite his frequent screw ups. I liked the film. Its not the be all and end all but it was a nice way to cap off an evening of sitting on the couch watching movies. 7 out of 10"
+        }
+      ]
+    },
+    "1": {
+      "accuracy": 0.9060429632603895,
+      "positive_share": 0.5167637020678578,
+      "label_mass": 0.9970863713746185,
+      "n": 4981,
+      "seconds": 39.5,
+      "seconds_per_1k": 7.9,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "it got switched off before the opening credits had even finished appearing. The first joke was just so appallingly lame and dreadfully acted that it had to go. You shouldn't really decide to watch this based on my review or not. I saw so little of it I shouldn't even really be commenting but suddenly it all became clear why the video shop guy was sniggering at us paying money to see it. Couldn't they have just made Earnest does Dallas?"
+        },
+        {
+          "label": "positive",
+          "text": "This, I think, is one of the best pictures ever made. It's so pure and beautiful. It really touched me. I'm glad David Lynch proved that a film doesn't necessarily need SFX, a twisting, complicated plot or flashy images. Way to go,Dave. I'd like to see Cronenberg do that!"
+        },
+        {
+          "label": "negative",
+          "text": "I saw this feature as part of the Asian American Film Festival in New York and was horrified by the graphic, sado-masochistic, child pornography that I witnessed. The story line is hidden beneath way too many graphic sex scenes - and, not one is in the least bit erotic - sick is the more the feeling. The director seemed to be going for shock value rather the exploring the various levels of why these characters are like this. See it if you can stomach it - I still have flashbacks."
+        },
+        {
+          "label": "positive",
+          "text": "Bromwell High is nothing short of brilliant. Expertly scripted and perfectly delivered, this searing parody of a students and teachers at a South London Public School leaves you literally rolling with laughter. It's vulgar, provocative, witty and sharp. The characters are a superbly caricatured cross section of British society (or to be more accurate, of any society). Following the escapades of Keisha, Latrina and Natella, our three \"protagonists\" for want of a better term, the show doesn't shy away from parodying every imaginable subject. Political correctness flies out the window in every episode. If you enjoy shows that aren't afraid to poke fun of every taboo subject imaginable, then Bromwell High will not disappoint!"
+        }
+      ]
+    },
+    "2": {
+      "accuracy": 0.9136719534230074,
+      "positive_share": 0.4974904637622967,
+      "label_mass": 0.9936869512286872,
+      "n": 4981,
+      "seconds": 47.6,
+      "seconds_per_1k": 9.6,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "It felt like I watched this movie thousand times before.It was absolutely predictable.Every time the story tried to get a bit twisted,every time I awaited something interesting to happen, I saw nothing but what I expected. Like \"The bread factory opened up another facility,because there was not enough bread\". In two words:Flat story,that has become a clich\u00e9,bad acting,bad special effects...Only the dumb Russian cop,Vlad, was a bit funny while punishing around the bad guys.The pile of muscles was so incredibly STUPID,that it made me laugh at him for a moment. I wonder why i waste my time spitting on that shame-of-a-movie... It won't get worse (because it is not possible) :D"
+        },
+        {
+          "label": "positive",
+          "text": "No message. No symbolism. No dark undercurrents.Just a wonderful melange of music, nostalgia and good fun put to-gether by people who obviously had a great time doing it. It's a refreshing antidote to some of the pretentious garbage being ground out by the studios. Of course ANYTHING with the incomparable Judi Dench is worth watching. And Cleo Laine's brilliant jazz singing is a bonus. This lady is in the same league as the late Ella. This goes on my movie shelf to be pulled out again anytime I feel the need for a warm experience and a hearty good natured chuckle. Just a wonderful film!"
+        },
+        {
+          "label": "negative",
+          "text": "I have anticipated the various Sci-fi and thriller type movies this summer but was so disappointed about this particular film. While some people walked out of the film, I decided to stay, only to laugh along with the other moviegoers at the acting, lack of suspense, ridiculous ending and difficult to follow story line. I found myself almost as confused as the main character in the film. The only redeeming quality of the film was the soundtrack. This is one of those budding star films which they later regret doing. In retrospect, I wouldn't even rent this one, let alone pay more than $5 to see."
+        },
+        {
+          "label": "positive",
+          "text": "Rob Roy is and underrated epic of passion and action!SOME MILD SPOILERS WITHIN. Liam Neeson gives a towering performance as Rob Roy MacGregor,one of the best in his career.Jessica Lange is letter-perfect as his wife Mary.They have the most passion and chemistry I've seen in a screen couple.John Hurt gives his best snotty aristocrat performance.Tim Roth portrays one of the great screen villains.His rape of Mary is repugnant and harrowing.He really is a magnificent bastard in this movie.The final duel between Rob and Cunningham is one of the best swordfights ever.Well scripted ans scored,and Michael Caton-Jones direction is flawless. 10 out of 10."
+        }
+      ]
+    },
+    "3": {
+      "accuracy": 0.9172856856053001,
+      "positive_share": 0.4824332463360771,
+      "label_mass": 0.9954405036754719,
+      "n": 4981,
+      "seconds": 48.3,
+      "seconds_per_1k": 9.7,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Bela Lugosi as creepy insane scientist who uses orchids to woo brides in order to steal life essence for aged wife. The midget in this film is hilarious!! A lot of freaks, plus a lot of padding and no plot makes watching this film a nightmare. I loved how all the pieces fell together in the end in typical Hollywood fashion. The story never gets interesting, and you feel helpless as you watch. Usually I'd score bore flicks like this one low, but the midget added just enough creepiness and entertainent to gain a couple more points."
+        },
+        {
+          "label": "positive",
+          "text": "I didn't mind all the walking. People really did walk places back then. It loaned an air of authenticity to this period piece and some perspective on the technology of the Martians. I too was disappointed by the effects, in particular the \"Thunderchild\" scene, which I regard as one of the most exciting in the book. But I can't praise this film enough, for its faithfulness to Wells's story! It's about time. The actors are likable and the performances are charming. Also this film is very much worth seeing just to hear Jamie Hall's truly great musical score. It was interesting to see the same actor play both the writer and his brother in London."
+        },
+        {
+          "label": "negative",
+          "text": "this is just a terrible 'comedy' -- it really is a bad film. there are no funny elements. no jokes that are funny. i don't know how some people can claim this dismal short film could be 'smartest' or 'quality.' perhaps if its the only film that a person has seen you can make that claim of the brothers. but, i have seen thousands of better films: namely leonard part six (now, that's funny)! i don't know how the brothers is even considered eligible to be listed on the internet movie database: its more like a home video than an actual film. jokes aside, just skip this film. a root canal is more enjoyable that this cliche-ridden unfunny material."
+        },
+        {
+          "label": "positive",
+          "text": "I used to watch this show as a child, and I loved it! I watched it when it came on Toonami YEARS ago....Sheesh, I sound so old! I must've been 13 or 14 when it came on...But anyways, it had a great plot line, and I'm one of those girlie-girls who watched (and ADORED) Sailormoon, and I enjoyed it very much. The animation wasn't the best....Quite amusing in some parts, actually, and the voice acting was EXTREMELY lame in the beginning, but it was all a good watch, and I found myself sucked into it day after day. Samurai Troopers/Ronin Warriors is a classic, and an all-time one of my faves. Go Ryo!!!!"
+        }
+      ]
+    },
+    "4": {
+      "accuracy": 0.9192771084337349,
+      "positive_share": 0.49497991967871485,
+      "label_mass": 0.9972495975144896,
+      "n": 4980,
+      "seconds": 41.3,
+      "seconds_per_1k": 8.3,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Joel Schumaker directs the script he co-wrote and has a group of Georgetown grads confronted with adult life situations. The story line is a scrambled mess, but some scenes are actually good. There is a lot of wasted talent and time here. The cast is more impressive than the movie. Featured are Demi Moore, Rob Lowe, Judd Nelson, Andrew McCarthy, Emilio Estevez, Ally Sheedy and Mare Winningham. The most notable being McCarthy and Moore. Lowe is quite obnoxious. Coming of age is not so damn easy."
+        },
+        {
+          "label": "positive",
+          "text": "I have to say I quite enjoyed Soldier. Russell was very good as this trained psychopath rediscovering his humanity. Very watchable and nowhere near as bad as I'd been led to believe. Yes it has problems but provides its share of entertainment."
+        },
+        {
+          "label": "negative",
+          "text": "I recently bought the DVD, forgetting just how much I hated the movie version of \"A Chorus Line.\" Every change the director Attenborough made to the story failed. By making the Director-Cassie relationship so prominent, the entire ensemble-premise of the musical sails out the window. Some of the musical numbers are sped up and rushed. The show's hit song gets the entire meaning shattered when it is given to Cassie's character. The overall staging is very self-conscious. The only reason I give it a 2, is because a few of the great numbers are still able to be enjoyed despite the film's attempt to squeeze every bit of joy and spontaneity out of it."
+        },
+        {
+          "label": "positive",
+          "text": "I watched this movie after watching Practical Magic, and the older film was far superior. I liked the way the lighting, makeup, and costumes changed as Gillian changed in the story. Jimmy Stewart's mannerisms didn't do a lot for me in this film, but I suppose they did serve to highlight the reserve of Gillian's character. I was also struck by Nicky's and Gillian's mannerisms--it was as if the director wanted him to appear effeminate and Gillian to appear masculine. The gestures Nicky makes when he's showing Redlich his powers especially struck me. I've never thought of warlocks as being effeminate, so it was an interesting way of contrasting those characters."
+        }
+      ]
+    }
+  },
+  "mean_accuracy": 0.9146323741059399,
+  "std_accuracy": 0.004655846739208709
+}

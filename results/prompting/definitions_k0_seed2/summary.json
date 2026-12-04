@@ -1,0 +1,77 @@
+{
+  "setting": "definitions_k0_seed2",
+  "args": {
+    "instruction": "definitions",
+    "k": 0,
+    "order": "interleaved",
+    "seed": 2,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home1/scur0073/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home1/scur0073/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.9100582212407147,
+      "positive_share": 0.46737602890985747,
+      "label_mass": 0.9504676816412494,
+      "n": 4981,
+      "seconds": 17.5,
+      "seconds_per_1k": 3.5,
+      "gpu_memory_gb": 2.64,
+      "demos": []
+    },
+    "1": {
+      "accuracy": 0.9054406745633407,
+      "positive_share": 0.4760088335675567,
+      "label_mass": 0.9500391602222997,
+      "n": 4981,
+      "seconds": 16.7,
+      "seconds_per_1k": 3.4,
+      "gpu_memory_gb": 2.64,
+      "demos": []
+    },
+    "2": {
+      "accuracy": 0.9102589841397309,
+      "positive_share": 0.4623569564344509,
+      "label_mass": 0.9519496467596459,
+      "n": 4981,
+      "seconds": 16.5,
+      "seconds_per_1k": 3.3,
+      "gpu_memory_gb": 2.64,
+      "demos": []
+    },
+    "3": {
+      "accuracy": 0.9208994177875929,
+      "positive_share": 0.4635615338285485,
+      "label_mass": 0.9518142000388199,
+      "n": 4981,
+      "seconds": 16.8,
+      "seconds_per_1k": 3.4,
+      "gpu_memory_gb": 2.64,
+      "demos": []
+    },
+    "4": {
+      "accuracy": 0.91285140562249,
+      "positive_share": 0.45923694779116464,
+      "label_mass": 0.9492221911179732,
+      "n": 4980,
+      "seconds": 16.8,
+      "seconds_per_1k": 3.4,
+      "gpu_memory_gb": 2.64,
+      "demos": []
+    }
+  },
+  "mean_accuracy": 0.9119017406707737,
+  "std_accuracy": 0.005093184567104527
+}

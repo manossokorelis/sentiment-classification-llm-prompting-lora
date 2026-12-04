@@ -1,0 +1,122 @@
+{
+  "setting": "plain_k2_interleaved_seed0",
+  "args": {
+    "instruction": "plain",
+    "k": 2,
+    "order": "interleaved",
+    "seed": 0,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.9170849227062838,
+      "positive_share": 0.5037141136318009,
+      "label_mass": 0.9961069277002496,
+      "n": 4981,
+      "seconds": 31.0,
+      "seconds_per_1k": 6.2,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I thought it would at least be aesthetically beautiful. It was slow, pretentious, and boring. I almost fell asleep. There are some decent songs, but there is this one song at the end which is just some guy yelling out \"Yaowwww!\" while someone taps randomly on a wooden object. That being said, there are some pretty songs, but it's not worth seeing hte movie over. Go on itunes (they have the album), preview it, and choose the good ones. Half the movie is some guy making tea. Well, that's a slight exaggeration. But you'll see what I mean if you see it. That being said: DON'T SEE IT!"
+        },
+        {
+          "label": "positive",
+          "text": "The part of The Grinch was made for Jim Carrey and I was extremely impressed with his performance. Not being a great fan of his I was apprehensive but pleasantly surprised with the outcome. Taylor Momsen as Cindy Lou Who was the cutest little girl I have seen on the screen for a long time and she showed a maturity beyond her years in her acting skills. I was even drawn to tears at one point! I've never read the Dr Seuss book of the tale so I didnt know what to expect, the humour was quite dark. Overall,I enjoyed the film (apart from the songs!) and would recommend it, for family viewing especially."
+        }
+      ]
+    },
+    "1": {
+      "accuracy": 0.9100582212407147,
+      "positive_share": 0.5007026701465569,
+      "label_mass": 0.9973717422830941,
+      "n": 4981,
+      "seconds": 25.9,
+      "seconds_per_1k": 5.2,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Too bad Chuck Norris has gone to TV. He made some good movies before he hit TV. This is a typical TV movie intended to pass the time. Unfortunately it wastes Chuck's talent as an actor. I hope he returns to the big screen some day."
+        },
+        {
+          "label": "positive",
+          "text": "A typical Clausen film, but then again not typical. Clausen writes, directs and play one of the leading roles. This is really a great film about normal people living normal lives trying to make the best of it. The 4 primary actors were fantastic. Fritz Helmut was convincing. You believe that he really is sick. Sonja Richter plays a nurse that really is an actor, but it turns out that she is the best nurse to take care of the old man. Everybody has problems and those who nobody believes in ends up being happy. But nothing good comes easy, they have to fight to win their life and love."
+        }
+      ]
+    },
+    "2": {
+      "accuracy": 0.9126681389279261,
+      "positive_share": 0.48685003011443484,
+      "label_mass": 0.9954025518748205,
+      "n": 4981,
+      "seconds": 21.7,
+      "seconds_per_1k": 4.4,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Buford's Beach Bunnies gives B-grade T&A films a bad name. As a fan of the genre, I was appalled to find little attempt being made to exploit the young actresses talents. I refer specifically to the distinct lack of nudity and simulated sex scenes. What are the next generation of sad teenage boys watching this on late night TV supposed to think?"
+        },
+        {
+          "label": "positive",
+          "text": "This movie will always be a Broadway and Movie classic, as long as there are still people who sing, dance, and act."
+        }
+      ]
+    },
+    "3": {
+      "accuracy": 0.9170849227062838,
+      "positive_share": 0.48183095763902833,
+      "label_mass": 0.9955589202148707,
+      "n": 4981,
+      "seconds": 29.6,
+      "seconds_per_1k": 5.9,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Historically accurate? Hmm... Perhaps... if you squint, and light falls upon the subject just-so. But core accuracy is no compensation for a dismal, patchy and inconsistent plot, reams of cardboard dialogue and an unsatisfying conclusion. The principal characters are merely characterizations; embarrassing stereotypes that range from the 'enigmatic and noble' American Indians through to the 'stuffy but sadistic' British officers. A wretched and unworthy rendition of a fascinating period in American history. I want my money back."
+        },
+        {
+          "label": "positive",
+          "text": "Simple-minded but good-natured drive-in movie about a simple-minded but good-natured high school graduate who has dreams of owning the coolest custom van in the world to use as his \"ballroom\". Bobby, our hero, spends his entire savings to acquire the vehicle of his dreams. Joint sharing and love making quickly commence with girls Bobby has picked up at the local pizza parlor, but he finds out much responsibility, danger and heartache come with being the owner of such a mechanical marvel. The Van is a guilty pleasure of mine. It captures the laid back mid 70's mood and has enough unintentional humor to put it into the \"so bad it's good\" category."
+        }
+      ]
+    },
+    "4": {
+      "accuracy": 0.9166666666666666,
+      "positive_share": 0.485140562248996,
+      "label_mass": 0.9967572078647384,
+      "n": 4980,
+      "seconds": 27.8,
+      "seconds_per_1k": 5.6,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I'm a sucker for a good romance, but this one doesn't qualify as either good or a romance. I had the plot nailed down before the credits were through. With such poor dialog, plot and character development, I suggest investing your hour and a half elsehere. I had to rush out and rent Serendipity for the third time so I could get the bad taste of this one out of my mouth."
+        },
+        {
+          "label": "positive",
+          "text": "I just watched the documentary \"Fog City Mavericks\" on the Starz cable TV network. It is without a doubt, one of my most enjoyable viewing experiences ever! It chronicles the San Francisco Bay area artists and creative talent responsible for the some of the best films ever made. In addition to the well-known artists listed, t also includes segments with Irvin Kershner, Caleb Deschanel and a segment about Pixar Animation Studios. I hope it will be released on DVD-this is a must for any collection about cinema history and brilliant film-making. If you are even remotely interested in movies and the people who create them, you will not be disappointed."
+        }
+      ]
+    }
+  },
+  "mean_accuracy": 0.9147125744495751,
+  "std_accuracy": 0.0028606736720613647
+}

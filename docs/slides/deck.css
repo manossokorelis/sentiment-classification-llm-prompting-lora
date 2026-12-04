@@ -1,0 +1,137 @@
+/* Editorial research deck: warm paper, ink, one teal accent that always means "Qwen + LoRA" (or the chosen setting).
+   Scale: 120 / 72 / 44 / 32 / 24. Serif (Instrument Serif) for titles and figures, Inter for everything else. */
+:root {
+  --paper: #f5f3ee; --card: #fcfbf8; --rule: #e3e1db; --track: #e6e3dc;
+  --ink: #16212b; --body: #4a5560; --muted: #5f6872;
+  --teal: #0b5d63; --teal-tint: #e1eded;
+  --coral1: #f6dcd3; --coral2: #edb7a6; --coral3: #e0907a;
+  --night: #12202a; --night-card: #1a2b36; --night-rule: #33495a;
+  --night-ink: #eef0ec; --night-body: #b6c2c8; --teal-light: #6fc1bc; --coral-light: #e89a82;
+}
+section { background: var(--paper); color: var(--ink); font-family: 'Inter', Arial, sans-serif; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 56px; box-sizing: border-box; }
+section.dark { background: var(--night); color: var(--night-ink); }
+
+/* header */
+.head { display: flex; flex-direction: column; gap: 14px; }
+.eyebrow { font-size: 24px; font-weight: 600; letter-spacing: 3px; color: var(--teal); }
+.dark .eyebrow { color: var(--teal-light); }
+.title { font-family: 'Instrument Serif', Georgia, serif; font-size: 72px; font-weight: 400; line-height: 1.05; letter-spacing: -0.5px; color: var(--ink); }
+.title i { color: var(--teal); }
+.dark .title { color: var(--night-ink); }
+.dark .title i { color: var(--teal-light); }
+
+/* footer band */
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1200px; font-size: 24px; color: var(--muted); }
+.pg { position: absolute; right: 128px; bottom: 64px; width: 120px; text-align: right; font-size: 24px; color: var(--muted); }
+.dark .foot, .dark .pg { color: var(--night-body); }
+
+/* body text */
+.h3 { font-size: 32px; font-weight: 600; line-height: 1.2; color: var(--ink); }
+.dark .h3 { color: var(--night-ink); }
+.txt { font-size: 24px; line-height: 1.45; color: var(--body); }
+.txt b { color: var(--ink); font-weight: 600; }
+.dark .txt { color: var(--night-body); }
+.dark .txt b { color: var(--night-ink); }
+.sub { font-size: 24px; line-height: 1.3; color: var(--muted); }
+.label { font-size: 24px; font-weight: 600; letter-spacing: 2px; color: var(--muted); }
+.fig { font-family: 'Instrument Serif', Georgia, serif; font-size: 72px; font-weight: 400; line-height: 1; color: var(--teal); }
+.fig.mid { font-size: 44px; color: var(--ink); }
+.fig.mid.hi { color: var(--teal); }
+
+/* layout helpers */
+.row { display: flex; gap: 96px; flex: 1; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 24px; }
+.stack { display: flex; flex-direction: column; gap: 8px; }
+.grow { flex: 1; }
+.rule-top { border-top: 2px solid var(--ink); padding-top: 20px; }
+
+/* slide 1: prompt card and next-word bars */
+.card { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 24px 32px; display: flex; flex-direction: column; gap: 6px; }
+.card .label { margin-top: 10px; }
+.card .first { margin-top: 0; }
+.card .txt { color: var(--ink); }
+.probs { display: flex; align-items: center; gap: 28px; }
+.prow { display: flex; align-items: center; gap: 16px; }
+.word { width: 130px; font-size: 24px; color: var(--ink); }
+.track { width: 280px; height: 26px; background: var(--track); border-radius: 4px; display: flex; overflow: hidden; }
+.fill { height: 26px; background: var(--teal); border-radius: 4px; }
+.fill.grey { background: #9aa1a8; }
+.val { width: 70px; font-size: 24px; font-weight: 600; color: var(--ink); }
+.val.hi { color: var(--teal); }
+.arrow { font-size: 32px; color: var(--muted); }
+.pill { font-size: 32px; font-weight: 600; color: var(--teal); background: var(--teal-tint); border-radius: 8px; padding: 6px 18px; }
+.strip { display: flex; gap: 40px; border-top: 2px solid var(--ink); padding-top: 20px; }
+.strip .stack { flex: 1; }
+
+/* slide 2: LoRA diagram */
+.lora { display: flex; align-items: center; gap: 28px; }
+.mat { display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 8px; }
+.mat.w { width: 180px; height: 180px; background: var(--track); }
+.mat.b { width: 44px; height: 180px; background: var(--teal); }
+.mat.a { width: 180px; height: 44px; background: var(--teal); }
+.mat .sym { font-family: 'Instrument Serif', Georgia, serif; font-size: 72px; line-height: 1; color: var(--ink); }
+.mat .tag { font-size: 24px; color: var(--muted); }
+.mat .on { font-size: 32px; font-weight: 600; color: #f5f3ee; }
+.op { font-family: 'Instrument Serif', Georgia, serif; font-size: 72px; color: var(--muted); }
+.mcol { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.mcap { font-size: 24px; color: var(--muted); }
+.nums { display: flex; gap: 48px; border-top: 2px solid var(--ink); padding-top: 24px; }
+.nums .stack { flex: 1; }
+
+/* slide 3: cost table */
+.cost { font-size: 24px; color: var(--ink); width: 100%; }
+.cost th { color: var(--muted); font-weight: 600; text-align: left; }
+.cost .r { text-align: right; }
+.cost .hl { background: var(--teal-tint); color: var(--teal); }
+
+/* slide 4: robustness matrix */
+.matrix { display: grid; grid-template-columns: 200px 120px 120px 120px 488px 548px; column-gap: 8px; row-gap: 8px; align-items: center; }
+.span3 { grid-column: span 3; }
+.ph { display: flex; flex-direction: column; gap: 6px; align-self: end; }
+.pad { padding-left: 48px; }
+.sys { font-size: 24px; color: var(--ink); }
+.sys.hi { color: var(--teal); font-weight: 600; }
+.ch { font-size: 24px; color: var(--muted); text-align: center; }
+.cell { font-size: 24px; text-align: center; padding: 16px 0; border-radius: 6px; background: var(--track); color: var(--ink); }
+.cell.c1 { background: var(--coral1); }
+.cell.c2 { background: var(--coral2); }
+.cell.c3 { background: var(--coral3); }
+.cell.hi { color: var(--teal); font-weight: 600; }
+.bar { display: flex; align-items: center; gap: 12px; }
+.b { height: 30px; border-radius: 0 4px 4px 0; background: #9aa1a8; }
+.b.hi { background: var(--teal); }
+.b.thin { height: 22px; }
+.b.dk { background: #5f656c; }
+.b.lt { background: #c4c8cd; }
+.b.dk.hi { background: var(--teal); }
+.b.lt.hi { background: #86b9bc; }
+.bv { font-size: 24px; color: var(--ink); }
+.bv.hi { color: var(--teal); font-weight: 600; }
+.pair { display: flex; flex-direction: column; gap: 6px; }
+.legend { display: flex; gap: 28px; align-items: center; }
+.key { display: flex; align-items: center; gap: 10px; }
+.sw { width: 22px; height: 22px; border-radius: 3px; }
+
+/* slide 5: pipeline on night */
+.pipe { display: flex; align-items: center; gap: 20px; }
+.node { flex: 1; border: 1px solid var(--night-rule); border-radius: 12px; padding: 24px 20px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.node .h3 { text-align: center; }
+.node .sub { color: var(--night-body); text-align: center; }
+.node.model { background: #17393d; border-color: #2f6e70; }
+.outs { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+.out { border-radius: 10px; padding: 12px 16px; font-size: 24px; font-weight: 600; text-align: center; }
+.out.yes { background: #17393d; color: var(--teal-light); border: 1px solid #2f6e70; }
+.out.no { background: #3a2621; color: var(--coral-light); border: 1px solid #7a4536; }
+.dark .arrow { color: var(--night-body); }
+.ideas { display: flex; flex-direction: column; gap: 0; }
+.idea { display: flex; flex-direction: column; gap: 4px; padding: 18px 0; border-top: 1px solid var(--night-rule); }
+.idea .tag { font-size: 24px; color: var(--night-body); }
+.idea .name { font-family: 'Instrument Serif', Georgia, serif; font-size: 44px; line-height: 1.1; color: var(--night-ink); }
+.idea.pick .tag { color: var(--teal-light); font-weight: 600; }
+.idea.pick .name { color: var(--teal-light); }
+.why { display: flex; flex-direction: column; gap: 10px; }
+.why .h3 { color: var(--teal-light); }
+
+/* motion: the plain rules above are the finished look */
+.rise { animation: rise 600ms cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i, 0) * 120ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }

@@ -1,0 +1,242 @@
+{
+  "setting": "plain_k8_interleaved_seed1",
+  "args": {
+    "instruction": "plain",
+    "k": 8,
+    "order": "interleaved",
+    "seed": 1,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.9198956032925115,
+      "positive_share": 0.4996988556514756,
+      "label_mass": 0.9884902840755809,
+      "n": 4981,
+      "seconds": 61.8,
+      "seconds_per_1k": 12.4,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I found the DVD version of this movie at a rummage sale. The basic premise is an affair between a teacher/coach a student. The acting is weak and the plot razor thin. This movie had all the depth and plot development of an adult film."
+        },
+        {
+          "label": "positive",
+          "text": "A brutally depressing script and some fine low-key performances by Peter Strauss and Pamela Reed and some good location shooting in Ohio power this fine TV movie about hard times in the rustbelt. As the mills close and the union jobs disappear, the blue-collar workers are threatened by everyone: management, owners, their wives and children. Strauss is completely believable in his role, and Pamela Reed is, as always, wonderful. See if you can recognize John Goodman before he put on weight. The heavy metal score -- was someone making a pun? -- is, at times, obtrusively annoying, but the cinematography by Frank Stanley is knockout, particularly the mill scenes."
+        },
+        {
+          "label": "negative",
+          "text": "This has got to be one of the worst movies I have ever seen. It is (I think) a story of a rebellious college basketball player, his tough-but-fair coach, his girlfriend, and a fellow student (played by Michael Margotta) who has continual nervous breakdowns. The story goes nowhere, there is zero character development, there is nobody to care about, and the performances, with the exception of Bruce Dern as the coach, are terrible. It is hard to believe how a talent like Jack Nicholson could direct such an awful movie. Make sure to avoid this turkey."
+        },
+        {
+          "label": "positive",
+          "text": "I saw this movie first on the Berlin Film Festival, and I had never seen Hong Kong cinema before. I felt like sitting in a roller coaster: the action was so quick, and there wasn't one boring moment throughout the film. It has martial arts, love, special effects and a fantastic plot. My favorite scene is when the Taoist drinks, sings and fights for himself - one of the many scenes which stress the extraordinary musical component of the movie. This film is a definite must!!"
+        },
+        {
+          "label": "negative",
+          "text": "This one is bad. A really bad and boring crime movie that has nothing out of the ordinary in it. A series of crimes, the killer that you do not see throughout the whole movie, the classic investigations. And also the classic tale about a cop who figures out what's going on and isn't believed by anyone, so he has to fight by himself to reveal the truth. Not too much in this one. Vote: 4 out of 10."
+        },
+        {
+          "label": "positive",
+          "text": "Wonderful film that mixes documentary and fiction in a way that makes the spectator question: what is the extent of truth in documentary films or is there such a thing as an objective documentary."
+        },
+        {
+          "label": "negative",
+          "text": "Angels who got a little icky were banned from heaven and now reside in a British forest where they seduce and chop up teens. Talk about high concept. On the plus side this little mother gives us Tom Savini, but since his acting range is limited to two minutes screen-time, his five minute presence seems a tad long. The angels run around the forest naked for the most part of the movie, but though they might have the body of an angel, their faces sure look like Joan Rivers on a bad day. Mediocre acting and amateurish gore-effects don't help and the night scenes fatally recall Paris Hilton's most famous movie. So bad that it is REALLY bad."
+        },
+        {
+          "label": "positive",
+          "text": "Overall I would have to say that I liked the movie. Some of the fight scenes are really good. Especially the fight against Leung Ka-Yan. One point that really bothered me was the fact that they used an Asian to play a black man. I mean really. Talk about bad taste. During a fight scene, you see one of the fighters on the floor is laughing. Otherwise, Sammo copies Bruce Lee's fighting moves perfectly. 5 out of 10 Stars."
+        }
+      ]
+    },
+    "1": {
+      "accuracy": 0.9102589841397309,
+      "positive_share": 0.5129492069865489,
+      "label_mass": 0.9917257679224349,
+      "n": 4981,
+      "seconds": 71.8,
+      "seconds_per_1k": 14.4,
+      "gpu_memory_gb": 2.72,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I think scarecrows are creepy, so it's a pity this movie doesn't make more of them. A bunch of robbers do an emergency parachute from a plane into a enormous field with scarecrows. One of them goes missing with the loot and so the rest chase him down while being set upon by inexplicably evil scarecrows. The acting is hammy and the scarecrows unimpressive (when they move). On the positive side, the director does get some suspense out of the static scarecrows. It is as Alfred Hitchcock says, \"A bomb under a table goes off, and that's surprise. We know the bomb is under the table but not when it will go off, and that's suspense.\""
+        },
+        {
+          "label": "positive",
+          "text": "A quiet, sweet and beutifully nostalgic movie on how it is to be confronted with old friends and surroundings from your youth with all that memories and the problems and sorrows of the present with you. A movie that makes you feel good. All the ingredients are here: old jelousy, rivalry, friendship and loyalty. Mischief, nightly fridge-raids and all the other fun stuff that we all remember from our summer camps. All the characters get the opportunity for a week to experience this again as the old camp-leader now is retiring and want to meet the children from the golden years of the camp. All of them are now in their thirties and in the middle of their careers."
+        },
+        {
+          "label": "negative",
+          "text": "How can you gather this respectable cast of young British actors and come up with such a pile of filmic manure? Horrible script, annoyingly hectic camera, awfully edited, gruesomely badly acted. Only Rhys Ifans tries to fill his role with life. Another painful proof that \"different\" sometimes equals \"dreck\". Why do the money people fail to read the scripts beforehand? Do yourself a favour: spare yourself and do something else - like hitting a mallet onto your knees. It's less painful and more fun than this movie!"
+        },
+        {
+          "label": "positive",
+          "text": "I saw this film at Amsterdam's International Documentary Film Festival and was privileged to meet both the directors and Tobias Schneebaum, all of whom are lively and outspoken New Yorkers. The film's title in Amsterdam was Keep the River on Your Right, making the sensational aspect of cannibalism somewhat less prominent. Equally important was the loving - and gay - relationship Tobias Schneebaum had with members of the groups he studied as an anthropologist. His reunion at nearly 80 years of age and inevitable leave-taking were very moving. I can only highly recommend this film to anyone looking for a moving story that is anything but pedestrian."
+        },
+        {
+          "label": "negative",
+          "text": "My first opinions on this movie were of course bad.I was expecting a horrible, crappy acting, bad entertainment, ridiculous special effects movie.What I got was actually not that bad.The special effects were absolutely horrible, but I found the movie itself quite interesting, and the script was actually pretty good and decent.The acting wasn't THAT bad, and overall I had fun watching this movie.It's still a pretty bad film, but it's not completely worthless like I thought it was going to be, and I'm pleased to know that this movie managed to wow me, even when it wasn't that good.Overall, it's a film that should be avoided, but to me it wasn't as bad as I was expecting it to be."
+        },
+        {
+          "label": "positive",
+          "text": "And look how a true story, \"... with a little help of it's friends...\" : a welldone and touching script, a good directing and a surprising great acting from a bunch of \"no-name\" actors, especially from the 4-yr-old Jodelle Ferland, becomes a must seen movie. 9/10"
+        },
+        {
+          "label": "negative",
+          "text": "Remade today, this film would be a very creepy, very disturbing dark comedy. Stalking, obsession, and a web of lies and manipulations are given a 1948 gloss of aren't-they-cute harmlessness. Drake plays the stalker, an unabashed user of people, alternately pathetic and manipulative, Grant plays the stalking victim, alternately angry and oblivious. Vastly disturbing; I haven't been able to look at classic romances with the same suspension of disbelief since."
+        },
+        {
+          "label": "positive",
+          "text": "A solid, if unremarkable film. Matthau, as Einstein, was wonderful. My favorite part, and the only thing that would make me go out of my way to see this again, was the wonderful scene with the physicists playing badmitton, I loved the sweaters and the conversation while they waited for Robbins to retrieve the birdie."
+        }
+      ]
+    },
+    "2": {
+      "accuracy": 0.9158803453121863,
+      "positive_share": 0.4844408753262397,
+      "label_mass": 0.9920597989931089,
+      "n": 4981,
+      "seconds": 68.0,
+      "seconds_per_1k": 13.7,
+      "gpu_memory_gb": 2.73,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Saw a trailer for this on another video, and decided to rent when it came out. Boy, was I disappointed! The story is extremely boring, the acting (aside from Christopher Walken) is bad, and I couldn't care less about the characters, aside from really wanting to see Nora's husband get thrashed. Christopher Walken's role is such a throw-away, what a tease!"
+        },
+        {
+          "label": "positive",
+          "text": "I first saw this film about 11 years ago when my former college Accounting professor recommended it to me. I was amazed that a movie from 1968 could so coherently and hilariously portray computer crime. Maggie Smith is delightful and Ustinov plays the \"retro hacker\" perfectly. \"O Nolo Mio\"!!!!!"
+        },
+        {
+          "label": "negative",
+          "text": "The script is nice.Though the casting is absolutely non-watchable.No style. the costumes do not look like some from the High Highbury society. Comparing Gwyneth Paltrow with Kate Beckinsale I can only say that Ms. Beckinsale speaks British English better than Ms. Paltrow, though in Ms. Paltrow's acting lies the very nature of Emma Woodhouse. Mr. Northam undoubtedly is the best Mr. Knightley of all versions, he is romantic and not at all sharp-looking and unfeeling like Mr. Knightley in the TV-version. P.S.The spectator cannot see at all Mr. Elton-Ms. Smith relationship's development as it was in the motion version, so one cannot understand where was all Emma's trying of make a Elton-Smith match (besides of the portrait)."
+        },
+        {
+          "label": "positive",
+          "text": "So often with Stephen King adaptations, you just get a collection of characters reciting dialogue from the books. This really captures the heart of the book. Maybe because they DON'T use large chunks of text straight from the book, but it's a bit more of an improv of the events in the story. A big part of its success is Miko Hughes as baby Gage. Dale Midkiff and Denise \"Tasha Yar\" Crosby really act like his parents. There's a scene where Louis is cuddling Gage, and they are very natural together. Fred Gwynne is WONDERFUL. He nails the Maine accent perfectly without lapsing into parody, and is wise and warm just like Jud should be. (8 out of 10)"
+        },
+        {
+          "label": "negative",
+          "text": "This film is the worst film I have ever seen. The story line is weak - I couldn't even follow it. The acting is high-schoolish. The sound track is irritating. The attempts at humor are not. The editing is horrible. The credits are even slow - I would be embarrassed to have my name associated with this waste of film. Don't waste your time even thinking about this attempt at acting."
+        },
+        {
+          "label": "positive",
+          "text": "this movie just goes to show that you dont need big explosions,muti-billion dollar computer graphics,or highly over paid actors and actresses to make a good movie, All you need is a excellent story line and plot. which the master of all japanese films,Akira Kurosawa pulls off brilliantly. I recommend this film to all that love a epic period piece. and for those that enjoy Kurosawas earlier works. 10/10"
+        },
+        {
+          "label": "negative",
+          "text": "I really disliked this movie....mainly because of the main characters! They are both immature, selfish, and self-centered people. They hurt EVERYBODY around them playing their silly game. The visual effects were good but what good are they if there are no characters that you connect with or a story line that is interesting. Am I supposed to be happy when these two psycho people FINALLY consummate their love for each other? After watching this movie I was thinking \"This is supposed be the #1 smash from France?\"........ *spoiler* As for the end: GOOD RIDDANCE! They both deserve each other!"
+        },
+        {
+          "label": "positive",
+          "text": "Cameron Grant is one of the best directors doing adult films. His only rival is Andrew Blake. Celeste is dynamite all thru the movie but the DR's office sequence with her & two other ladies is just incredible. Nearly as good is Asia Carrera's performance with the construction worker. I highly recommend this movie & gave it a 9. It's almost as good as Cameron Grant's ELEMENTS OF DESIRE which I gave a 10."
+        }
+      ]
+    },
+    "3": {
+      "accuracy": 0.9184902629993977,
+      "positive_share": 0.49046376229672756,
+      "label_mass": 0.9943926955317666,
+      "n": 4981,
+      "seconds": 71.3,
+      "seconds_per_1k": 14.3,
+      "gpu_memory_gb": 2.72,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "This movie looks like it was made for TV . For years I waited for some movie to be made about Rubin Carter, because I loved to see him box at the old MSG, and to see this movie was very disappointing.I have alot of respect for Mr Washington, but he was awful and boring.There is really nothing good to say about this movie except I did like the song."
+        },
+        {
+          "label": "positive",
+          "text": "This is a really funny film, especially the second, third and fourth time you watch it. It's a pretty short film, and i definitely recommend watching it more than once, you will 'get it' more the second time. It's like spinal tap but the rap version. It has a lot of attitude in it which can be a negative thing in rap influenced films, but it's just a total p**s take and isn't a problem because of the irony it creates. Plenty of stand-out bits, one of those types of films which you will find yourself quoting lines with your mates, and it WILL raise laughter. My personal favourite part is the 'guerrillas in the midst' section. Great video, superb!"
+        },
+        {
+          "label": "negative",
+          "text": "I have to admit I've caught this one a few times on the USA Network. There's just something about the, well, sheer stupidity of this flick which makes me want to watch it whenever it's on. Yes, you're right about the sub-par acting, the plot which only an seven year old could like, etc. But I can't help feeling sympathetic toward some of the actors. Then again, a few of these actors signed up for the even more atrocious sequel."
+        },
+        {
+          "label": "positive",
+          "text": "Billed as the story of Steve Biko -- played excellently by Denzel Washington, as you'd expect -- this was actually more the story of Donald Woods, played by Kevin Kline. This was undoubtedly the making of Kline as a serious actor, and he was surprisingly good in the role. Attenborough gave this the sort of direction you'd expect, and the often spectacular scenes of the masses were those of the sort that only he can get across. The remainder of the cast was competent enough and did a good job, in what ends up as an ultimately sad tale of a South Africa that is still nowhere near the distant past."
+        },
+        {
+          "label": "negative",
+          "text": "What's with the murky video in the beginning and sporadically throughout the movie? It's like someone put muddy water on the camera lens. The violence and nudity might turn some people off but, that, along with the mostly bad acting is what makes a good cult movie I suppose. My favorite line is delivered by Tarquin the Vampire, \"Alas, your breed is dumb.\" Okay, no one should ever say \"alas\" in a movie line unless they're English and living in the 18th century. The acting by the Van Helsing character and bad girl \"Rally\" isn't bad. I also liked Master Little played by Ron Little. Wicked martial arts! Don't take it too seriously and you'll enjoy it."
+        },
+        {
+          "label": "positive",
+          "text": "This movie is rich with action and gore. The story line is strong enough to support the action sequences. The English version needs a tad bit of help in the dubbing department but it was still enjoyable. This movie ranks among my personal favorites next to \"Hard Boiled\" ..."
+        },
+        {
+          "label": "negative",
+          "text": "Extremely dull drama starring a very young Roddy McDowall, who trains a wild horse, the Flicka of the title, and is the only reason for watching the movie in the first place. Coated in blaring, overbearing music and weighed down by schmaltzy dialogue, this is one of those interminable films that bores you to the point of a gnawing headache. The naffly-titled sequel, 'Thunderhead, Son of Flicka', in which McDowall trains the next generation of nag, is marginally better than the original but the pace remains slow and the score continues to pummel you into submission, although there are at least one or two scenes that don't induce a coma."
+        },
+        {
+          "label": "positive",
+          "text": "This movie is plain fun.I has nothing to do with the original America Pie, but it is fun to watch. Another try, but better than Band camp and The naked mile, at least funnier. Just after first five minutes i was laughing my ass out, so I decided to call my friend and we would watch it together.We had a few beers and we had fun. You will not find any deep message in this movie, but it's worth watching. So, lay back and just enjoy."
+        }
+      ]
+    },
+    "4": {
+      "accuracy": 0.9170682730923695,
+      "positive_share": 0.510441767068273,
+      "label_mass": 0.9907056214220552,
+      "n": 4980,
+      "seconds": 70.6,
+      "seconds_per_1k": 14.2,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "This film is the worst film I have ever seen. The story line is weak - I couldn't even follow it. The acting is high-schoolish. The sound track is irritating. The attempts at humor are not. The editing is horrible. The credits are even slow - I would be embarrassed to have my name associated with this waste of film. Don't waste your time even thinking about this attempt at acting."
+        },
+        {
+          "label": "positive",
+          "text": "\"A little nonsense now and then, is cherished by the wisest men.\" If you are too smart to watch this movie, then you are too smart to be alive. Wonderful romp, wonderful premise, period piece done with acute eye for detail. Walter Matthau, Meg Ryan, Tim Robbins - et al - just wonderful! Rent it, sit down, relax, take it in, smile a little. Enjoy yourself. Then, thank me."
+        },
+        {
+          "label": "negative",
+          "text": "I gave 1 to this film. I can't understand how Ettore Scola,one of the greater directors of Italian cinema, made a film like this, so stupid and ridiculous! All the stories of the people involved in the movie are unsubstantial,boring and not interesting. Too long,too boring. The only things I save in this movie are Giancarlo Giannini and Vittorio Gasmann. Hope that Scola will change radically themes and style in his next film."
+        },
+        {
+          "label": "positive",
+          "text": "I found this movie really funny because you have a youthful black comedian (Chris Rock) who dies and is sent back to earth in a mid-50's white mans body. He doesn't realize that his behavior should change and continues to act as he had before. He listens to rap music, sings along, and plays the stereotypical part of an urban black man. The real humor in this movie was watching the trouble that this behavior gets him into with the black community."
+        },
+        {
+          "label": "negative",
+          "text": "The plot doesn't offer any new excitements, it even starts the same as cube I. This time there are no other enhancements for the cube machinery, except for having an extra exit, which is not guarded, very ingenious. The characters are also not so well elaborated as in the first episode, they just became \"flat\" as in a soap opera. If somebody makes it to the normal exit, the person would be asked some questions, like \"do you believe in god?\", its not really creative or original and especially in my opinion it doesn't fit into the mystery of the cube with it traps. Really there is nothing much else to say about it."
+        },
+        {
+          "label": "positive",
+          "text": "It's hard to put your finger on this one. Basically I suppose it's a comedy about an idle rich drunk who falls in love with a (comparatively) poor girl, whom he wants to marry at the risk of being disowned by his family. It has funny moments, romantic moments, and touching moments. Dudley Moore is funny and somehow makes his self-centred character endearing, Liza Minelli is a convincing foil as the the feisty opposite he attracts, but John Gielgud steals the show as Arthur's wonderfully sarcastic butler. It's corny but great fun with a memorable soundtrack, and ran for nearly 3 months at our local fleapit."
+        },
+        {
+          "label": "negative",
+          "text": "Fairly good movie, but not a true story. Rubin \"Hurricane\" Carter was a notorius liar, a murder and was never found not guilty. New Jersey State just didn't go for it a third time as 20 years had gone. Carter got an offer in 1976: \"Pass a lie test and go free\". He didn't take it. This film should never have been made, but money talks. A lot of people have unjustly spend their lives in prison and undoubtedly more blacks than white. Why choose a fake story? Jens"
+        },
+        {
+          "label": "positive",
+          "text": "This is a brilliant and well made contribution by a group of fans, and considering it's made in a back bedroom on a painted green screen it's story lines are complex and twisting, and it's characters show realistic depth and dimension. The CGI created by the crew is breathtaking. While it's first season might be a little shaky, it's final few are well thought out and well shot. Some fans might have thought that the Star Trek Franchise had come to an end with the early cancellation of Enterprise, but these fans don't take no for an answer. I recommend this to fans and newcomers alike, 10/10 hidden frontier crew. Make it so..."
+        }
+      ]
+    }
+  },
+  "mean_accuracy": 0.9163186937672391,
+  "std_accuracy": 0.0033161451712633984
+}

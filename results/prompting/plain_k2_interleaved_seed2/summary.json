@@ -1,0 +1,122 @@
+{
+  "setting": "plain_k2_interleaved_seed2",
+  "args": {
+    "instruction": "plain",
+    "k": 2,
+    "order": "interleaved",
+    "seed": 2,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.9160811082112026,
+      "positive_share": 0.5179682794619554,
+      "label_mass": 0.9953943162145349,
+      "n": 4981,
+      "seconds": 27.8,
+      "seconds_per_1k": 5.6,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I wanted to see the movie because of an article in a film magazine. It wasn't a highly recommended one by the critic. The storyline is different and I am sure that it could have been a good movie if it was in right hands. Directing and acting were awful!! I had the feeling of watching a movie which was made a bunch of amateurs. Although the movie started promisingly, it got worse and worse. I think this is an unoriginal movie with awkward characters.. I still think that it is worth watching as I haven't seen films subjecting gay porn. Don't keep your expectations high though,then you will be very disappointed. * out of *****"
+        },
+        {
+          "label": "positive",
+          "text": "This is the movie for those who believe cinema is the seventh art, not an entertainment business. Lars von Trier creates a noir atmosphere of post-war Germany utterly captivating. You get absorbed into the dream and you're let go only at the end credits. The plot necessarily comes second, but it still is a thrilling story with tough issues being raised. Just wonderful."
+        }
+      ]
+    },
+    "1": {
+      "accuracy": 0.9082513551495683,
+      "positive_share": 0.5161614133708091,
+      "label_mass": 0.9961332913814982,
+      "n": 4981,
+      "seconds": 28.9,
+      "seconds_per_1k": 5.8,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "it got switched off before the opening credits had even finished appearing. The first joke was just so appallingly lame and dreadfully acted that it had to go. You shouldn't really decide to watch this based on my review or not. I saw so little of it I shouldn't even really be commenting but suddenly it all became clear why the video shop guy was sniggering at us paying money to see it. Couldn't they have just made Earnest does Dallas?"
+        },
+        {
+          "label": "positive",
+          "text": "Like his earlier film, \"In a Glass Cage\", Agust\u00ed Villaronga achieves an intense and highly poetic canvas that is even more refined visually than its predecessor. This is one of the most visually accomplished and haunting pictures one could ever see. The heightened drama, intensity and undertone of violence threatens on the the melodramatic or farcical, yet never steps into it. In that way, it pulls off an almost impossible feat: to be so over-the-top and yet so painfully restrained, to be so charged and yet so understated, and even the explosives finales are virtuosic feasts of the eye. Unabashed, gorgeous, and highly tense... this film is simply superb!"
+        }
+      ]
+    },
+    "2": {
+      "accuracy": 0.9172856856053001,
+      "positive_share": 0.49829351535836175,
+      "label_mass": 0.9953467745159649,
+      "n": 4981,
+      "seconds": 30.6,
+      "seconds_per_1k": 6.1,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "It felt like I watched this movie thousand times before.It was absolutely predictable.Every time the story tried to get a bit twisted,every time I awaited something interesting to happen, I saw nothing but what I expected. Like \"The bread factory opened up another facility,because there was not enough bread\". In two words:Flat story,that has become a clich\u00e9,bad acting,bad special effects...Only the dumb Russian cop,Vlad, was a bit funny while punishing around the bad guys.The pile of muscles was so incredibly STUPID,that it made me laugh at him for a moment. I wonder why i waste my time spitting on that shame-of-a-movie... It won't get worse (because it is not possible) :D"
+        },
+        {
+          "label": "positive",
+          "text": "In her first nonaquatic role, Esther Williams plays a school teacher who's the victim of sexual assault. She gives a fine performance, proving she could be highly effective out of the swimming pool. As the detective out to solve the case, George Nader gives perhaps his finest performance. And he is so handsome it hurts! John Saxon is the student under suspicion, and although he gets impressive billing in the credits, it's Edward Andrews as his overly-protective father who is the standout. Bathed in glorious Technicolor, The Unguarded Moment is irresistible hokum and at times compelling drama."
+        }
+      ]
+    },
+    "3": {
+      "accuracy": 0.9142742421200563,
+      "positive_share": 0.49106605099377637,
+      "label_mass": 0.9959476587164955,
+      "n": 4981,
+      "seconds": 30.0,
+      "seconds_per_1k": 6.0,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Bela Lugosi as creepy insane scientist who uses orchids to woo brides in order to steal life essence for aged wife. The midget in this film is hilarious!! A lot of freaks, plus a lot of padding and no plot makes watching this film a nightmare. I loved how all the pieces fell together in the end in typical Hollywood fashion. The story never gets interesting, and you feel helpless as you watch. Usually I'd score bore flicks like this one low, but the midget added just enough creepiness and entertainent to gain a couple more points."
+        },
+        {
+          "label": "positive",
+          "text": "I didn't mind all the walking. People really did walk places back then. It loaned an air of authenticity to this period piece and some perspective on the technology of the Martians. I too was disappointed by the effects, in particular the \"Thunderchild\" scene, which I regard as one of the most exciting in the book. But I can't praise this film enough, for its faithfulness to Wells's story! It's about time. The actors are likable and the performances are charming. Also this film is very much worth seeing just to hear Jamie Hall's truly great musical score. It was interesting to see the same actor play both the writer and his brother in London."
+        }
+      ]
+    },
+    "4": {
+      "accuracy": 0.9162650602409639,
+      "positive_share": 0.4895582329317269,
+      "label_mass": 0.9969898399818374,
+      "n": 4980,
+      "seconds": 27.5,
+      "seconds_per_1k": 5.5,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Joel Schumaker directs the script he co-wrote and has a group of Georgetown grads confronted with adult life situations. The story line is a scrambled mess, but some scenes are actually good. There is a lot of wasted talent and time here. The cast is more impressive than the movie. Featured are Demi Moore, Rob Lowe, Judd Nelson, Andrew McCarthy, Emilio Estevez, Ally Sheedy and Mare Winningham. The most notable being McCarthy and Moore. Lowe is quite obnoxious. Coming of age is not so damn easy."
+        },
+        {
+          "label": "positive",
+          "text": "Jeremy Brett is simply the best Holmes ever, narrowly edging out the great Basil Rathbone of course, and this is probably the best adaptation of a Conon-Doyle short story. A length adaptation includes some new plot strands that fit in well to the surrounding drama and heightens the hatred one feels for Milverton. Excellent performances all round, especially from Robert Hardy, and both Brett and Hardwick fully rounded and comfortable in their roles makes this a superb piece of drama."
+        }
+      ]
+    }
+  },
+  "mean_accuracy": 0.9144314902654183,
+  "std_accuracy": 0.0032387789764002236
+}

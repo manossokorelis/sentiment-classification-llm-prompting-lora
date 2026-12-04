@@ -1,0 +1,122 @@
+{
+  "setting": "plain_k2_interleaved_seed1",
+  "args": {
+    "instruction": "plain",
+    "k": 2,
+    "order": "interleaved",
+    "seed": 1,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.9198956032925115,
+      "positive_share": 0.4992973298534431,
+      "label_mass": 0.9972794340739071,
+      "n": 4981,
+      "seconds": 26.9,
+      "seconds_per_1k": 5.4,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I found the DVD version of this movie at a rummage sale. The basic premise is an affair between a teacher/coach a student. The acting is weak and the plot razor thin. This movie had all the depth and plot development of an adult film."
+        },
+        {
+          "label": "positive",
+          "text": "YES, the plot is hardly plausible and very thin. YES, the acting does range from average to laughable. YES, it has been done so many times before. However what we are dealing with is a film that does not shy away from these facts and pretends to be nothing more than it is. There are indeed some original death scenes and the tension does increase throughout the movie. In addition you are never more than a few minutes away from a gory killing. I urge everyone to watch this film with an unprejudiced eye and see it for what it set out to be; a scary, funny slasher flick with a theme tune second to none."
+        }
+      ]
+    },
+    "1": {
+      "accuracy": 0.9138727163220237,
+      "positive_share": 0.5149568359767115,
+      "label_mass": 0.9973848441522587,
+      "n": 4981,
+      "seconds": 30.0,
+      "seconds_per_1k": 6.0,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I think scarecrows are creepy, so it's a pity this movie doesn't make more of them. A bunch of robbers do an emergency parachute from a plane into a enormous field with scarecrows. One of them goes missing with the loot and so the rest chase him down while being set upon by inexplicably evil scarecrows. The acting is hammy and the scarecrows unimpressive (when they move). On the positive side, the director does get some suspense out of the static scarecrows. It is as Alfred Hitchcock says, \"A bomb under a table goes off, and that's surprise. We know the bomb is under the table but not when it will go off, and that's suspense.\""
+        },
+        {
+          "label": "positive",
+          "text": "Once again the two bickering professors must join together to save the lost world. The five members of the first expedition return (see The Lost World, 1992, for a list of actors). A man seeking oil brings a drilling crew to the plateau. Instead of striking oil they tap an underground volcano which threatens all life in the Lost World. The oil crew clash with the native people and the scientific expedition. Although the situation looks hopeless.... (I'm not going to tell you the ending)."
+        }
+      ]
+    },
+    "2": {
+      "accuracy": 0.9142742421200563,
+      "positive_share": 0.4912668138927926,
+      "label_mass": 0.9960814640363478,
+      "n": 4981,
+      "seconds": 24.2,
+      "seconds_per_1k": 4.9,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Saw a trailer for this on another video, and decided to rent when it came out. Boy, was I disappointed! The story is extremely boring, the acting (aside from Christopher Walken) is bad, and I couldn't care less about the characters, aside from really wanting to see Nora's husband get thrashed. Christopher Walken's role is such a throw-away, what a tease!"
+        },
+        {
+          "label": "positive",
+          "text": "Although the beginning of the movie in New York takes too long, the movie is a must see for people who like this genre. When Hannah goes to Berlin to visit the older woman who helped her mother during the war, the movie gets much much better.The movie is a bit like The Pianist, can not really be compared."
+        }
+      ]
+    },
+    "3": {
+      "accuracy": 0.9162818711102189,
+      "positive_share": 0.48464163822525597,
+      "label_mass": 0.9974699455125101,
+      "n": 4981,
+      "seconds": 25.9,
+      "seconds_per_1k": 5.2,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "This movie looks like it was made for TV . For years I waited for some movie to be made about Rubin Carter, because I loved to see him box at the old MSG, and to see this movie was very disappointing.I have alot of respect for Mr Washington, but he was awful and boring.There is really nothing good to say about this movie except I did like the song."
+        },
+        {
+          "label": "positive",
+          "text": "When I saw the trailers I just HAD to see the film. And when I had, I kinda had a feeling that felt like unsatisfied. It was a great movie, don't get me wrong, but I think the great parts where already in the trailers, if you catch my drift. It went very fast and it rolled on, so I was never bored, and I enjoyed watching it. The humor was absolutely great. My first contact with a sloth (..or something like it)."
+        }
+      ]
+    },
+    "4": {
+      "accuracy": 0.9204819277108434,
+      "positive_share": 0.49136546184738955,
+      "label_mass": 0.994627424607794,
+      "n": 4980,
+      "seconds": 29.2,
+      "seconds_per_1k": 5.9,
+      "gpu_memory_gb": 2.7,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "This film is the worst film I have ever seen. The story line is weak - I couldn't even follow it. The acting is high-schoolish. The sound track is irritating. The attempts at humor are not. The editing is horrible. The credits are even slow - I would be embarrassed to have my name associated with this waste of film. Don't waste your time even thinking about this attempt at acting."
+        },
+        {
+          "label": "positive",
+          "text": "The great and underrated Marion Davies shows her stuff in this late (1928) silent comedy that also showcases the wonderful William Haines. Davies plays a hick from Georgia who crashes Hollywood with help from Haines. They appear in cheap comedies until Marion is \"discovered\" and becomes a big dramatic star. A great lampoon on Hollywood and its pretentions. Davies & Haines are a wonderful team (too bad they never made a talkie together) and the guest shots from the likes of Charlie Chaplin, Douglas Fairbanks, William S. Hart, John Gilbert, Elinor Glynn, and Marion Davies (you have to see it) are a hoot. A must for any serious film buff or for anyone interested in the still-maligned Marion Davies!"
+        }
+      ]
+    }
+  },
+  "mean_accuracy": 0.9169612721111307,
+  "std_accuracy": 0.0027650030050331478
+}

@@ -1,0 +1,56 @@
+<section id="robust">
+<div class="head">
+<p class="eyebrow">04 · ROBUSTNESS · 200 REVIEWS PER TEST</p>
+<h2 class="title">LLMs hold up off IMDB; <i>LoRA changes its mind least</i></h2>
+</div>
+<div class="matrix rise" style="--i:1">
+<div></div>
+<div class="ph span3"><h3 class="h3">Domain shift</h3><p class="sub">accuracy (%); darker = bigger drop from IMDB</p></div>
+<div class="ph pad"><h3 class="h3">Paraphrases</h3><p class="sub">predictions that change when DIPPER rewrites the review</p></div>
+<div class="ph pad"><h3 class="h3">One opposite sentence</h3><p class="sub">accuracy lost when a sentence with the opposite sentiment is added</p></div>
+<div></div>
+<p class="ch">IMDB</p>
+<p class="ch">Yelp</p>
+<p class="ch">Rotten T.</p>
+<div></div>
+<div class="legend pad"><div class="key"><div class="sw" style="background:#5f656c"></div><p class="sub">at the start</p></div><div class="key"><div class="sw" style="background:#c4c8cd"></div><p class="sub">at the end</p></div></div>
+<p class="sys">MLP</p>
+<p class="cell">89.5</p>
+<p class="cell c1">80.0</p>
+<p class="cell c3">67.0</p>
+<div class="bar pad"><div class="b" style="width:334px"></div><p class="bv">11.5%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk" style="width:52px"></div><p class="bv">3.5%</p></div><div class="bar"><div class="b thin lt" style="width:52px"></div><p class="bv">3.5%</p></div></div>
+<p class="sys">LSTM</p>
+<p class="cell">86.0</p>
+<p class="cell">84.0</p>
+<p class="cell c2">74.0</p>
+<div class="bar pad"><div class="b" style="width:232px"></div><p class="bv">8.0%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk" style="width:180px"></div><p class="bv">12%</p></div><div class="bar"><div class="b thin lt" style="width:270px"></div><p class="bv">18%</p></div></div>
+<p class="sys">Qwen 0-shot</p>
+<p class="cell">94.5</p>
+<p class="cell">93.5</p>
+<p class="cell c2">80.0</p>
+<div class="bar pad"><div class="b" style="width:218px"></div><p class="bv">7.5%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk" style="width:142px"></div><p class="bv">9.5%</p></div><div class="bar"><div class="b thin lt" style="width:158px"></div><p class="bv">10.5%</p></div></div>
+<p class="sys">Qwen 2-shot</p>
+<p class="cell">95.0</p>
+<p class="cell">93.5</p>
+<p class="cell c1">88.0</p>
+<div class="bar pad"><div class="b" style="width:160px"></div><p class="bv">5.5%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk" style="width:98px"></div><p class="bv">6.5%</p></div><div class="bar"><div class="b thin lt" style="width:338px"></div><p class="bv">22.5%</p></div></div>
+<p class="sys">Qwen 4-shot</p>
+<p class="cell">94.0</p>
+<p class="cell">92.5</p>
+<p class="cell c1">85.5</p>
+<div class="bar pad"><div class="b" style="width:203px"></div><p class="bv">7.0%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk" style="width:98px"></div><p class="bv">6.5%</p></div><div class="bar"><div class="b thin lt" style="width:375px"></div><p class="bv">25%</p></div></div>
+<p class="sys hi">Qwen LoRA</p>
+<p class="cell hi">95.0</p>
+<p class="cell hi">95.5</p>
+<p class="cell c1 hi">85.5</p>
+<div class="bar pad"><div class="b hi" style="width:130px"></div><p class="bv hi">4.5%</p></div>
+<div class="pair pad"><div class="bar"><div class="b thin dk hi" style="width:52px"></div><p class="bv hi">3.5%</p></div><div class="bar"><div class="b thin lt hi" style="width:75px"></div><p class="bv hi">5%</p></div></div>
+</div>
+<p class="foot">Code on GitHub: sentiment-classification-llm-prompting-lora</p>
+<p class="pg">4 / 5</p>
+</section>

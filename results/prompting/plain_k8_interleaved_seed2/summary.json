@@ -1,0 +1,242 @@
+{
+  "setting": "plain_k8_interleaved_seed2",
+  "args": {
+    "instruction": "plain",
+    "k": 8,
+    "order": "interleaved",
+    "seed": 2,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "demo_words": 120,
+    "data": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/data/cross_validation_sets.pkl",
+    "out": "/gpfs/home4/scur0856/uva-msai/nlp1/sentiment-classification-llm-prompting-lora/results/prompting",
+    "device": "cuda",
+    "max_tokens": 32768,
+    "max_batch": 64,
+    "limit": null
+  },
+  "folds": {
+    "0": {
+      "accuracy": 0.9184902629993977,
+      "positive_share": 0.5103392892993375,
+      "label_mass": 0.9911464524422274,
+      "n": 4981,
+      "seconds": 79.3,
+      "seconds_per_1k": 15.9,
+      "gpu_memory_gb": 2.73,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "I wanted to see the movie because of an article in a film magazine. It wasn't a highly recommended one by the critic. The storyline is different and I am sure that it could have been a good movie if it was in right hands. Directing and acting were awful!! I had the feeling of watching a movie which was made a bunch of amateurs. Although the movie started promisingly, it got worse and worse. I think this is an unoriginal movie with awkward characters.. I still think that it is worth watching as I haven't seen films subjecting gay porn. Don't keep your expectations high though,then you will be very disappointed. * out of *****"
+        },
+        {
+          "label": "positive",
+          "text": "This movie is one exception of the rule that a sequel is worser than the original. Its comedy at its best. This movie is a fast action slapstick comedy where something seems to happened every second. At more than one occasion the entire audience laughed loudly at a joke. Its a big advantage to have seen the first movie but its not a requirement. G\u00f6ta kanal 2 also have the advantage of being a parody on the latest decades reality production TV series such as survivor (expediton: Robinson in Swedish) This is a Swedish movie for the Swedish audience. Thus don't see it if you aren't familiar with Sweden and its language. Otherwise: Have fun! Johan"
+        },
+        {
+          "label": "negative",
+          "text": "This, the direct-to-video death rattle of the Tremors series, features sixty inspired seconds (sawblade: you'll know it when you see it) and more tedium and filler than you can shake a stick at. Tremors 4 was obviously shot on a cripplingly low budget. That means they only had enough special effects mojo for three or four minutes of precious worm-on-human violence, tops. The lackluster, cliche-spouting cast and hackneyed writing ensure that the remaining hour and a half of the Tremors 4 experience feels at least fifteen thousand years long. Only hardcore Tremors fans will be able to sit through, much less enjoy this film. If you aren't among them- don't bother."
+        },
+        {
+          "label": "positive",
+          "text": "Simon Pegg plays a rude crude and often out of control celebrity journalist who is brought from England to work for a big American magazine. Of course his winning ways create all sorts of complications. Amusing fact based comedy that co stars Kristen Dunst (looking rather grown up), Danny Huston, and Jeff Bridges. It works primarily because we like Simon Pegg despite his bad behavior. We completely understand why Kristen Dunst continues to talk to him despite his frequent screw ups. I liked the film. Its not the be all and end all but it was a nice way to cap off an evening of sitting on the couch watching movies. 7 out of 10"
+        },
+        {
+          "label": "negative",
+          "text": "This is just a case of a previously worthless island changed into something worthwhile. Jesus Christ people lets throw a big fit over 2000 islanders big deal.This is just a case of a previously worthless island changed into something worthwhile. Jesus Christ people lets throw a big fit over 2000 islanders big deal.This is just a case of a previously worthless island changed into something worthwhile. Jesus Christ people lets throw a big fit over 2000 islanders big deal.This is just a case of a previously worthless island changed into something worthwhile. Jesus Christ people lets throw a big fit over 2000 islanders big deal."
+        },
+        {
+          "label": "positive",
+          "text": "I appreciated the photography, the textures, the colours and often, unlike one comment, the lighting. What was lacking for me was a coherent storyline.I found it often disjointed, badly edited and at times difficult to follow. My version was 110 minutes, IMDb shows one at 125m. Possibly the cuts and subtitles didn't help. I applaud any films that escape from the Hollywood mould but this left me disappointed. Miss Gillain was luminous and the performances were all fine, I just wanted a little more dialogue. If anyone would like to see another film that has some affinity with this one, try 'Hideous Kinky'with Kate Winslet."
+        },
+        {
+          "label": "negative",
+          "text": "This is an hybrid creature born at Carl Macek mind. With Robotech the second generation (Robotech Masters) and Megazone 23 into one miserable movie, that have no logic! The story is very, very bad, and you cannot forgive the action of Megazone when have nothing to do with Robotech. If this movie have so high rank is for the TV series and not for itself!! I did said it, the name cannot save this!"
+        },
+        {
+          "label": "positive",
+          "text": "Fragglerock is excellent in the way that Schindler's List was excellent. A Great watch for children and adults of all genders. Big noses can be seen as hinting towards phallic symbols, in the same way that H.R. Puff N Stuff had hinted towards marijuana smoking. Your kids will love this movie. I enjoyed it very much as a child. My father showed me this movie as a child. He enjoyed it as well and pointed out that the exaggerated noses were phallic symbols. Although at the time I had no clue about what those were. The movie is comedy and adventure. The storyline is wacky and cheerful. I and you shall enjoy this together."
+        }
+      ]
+    },
+    "1": {
+      "accuracy": 0.9096566954426822,
+      "positive_share": 0.5039148765308171,
+      "label_mass": 0.9917188203734486,
+      "n": 4981,
+      "seconds": 66.9,
+      "seconds_per_1k": 13.4,
+      "gpu_memory_gb": 2.72,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "it got switched off before the opening credits had even finished appearing. The first joke was just so appallingly lame and dreadfully acted that it had to go. You shouldn't really decide to watch this based on my review or not. I saw so little of it I shouldn't even really be commenting but suddenly it all became clear why the video shop guy was sniggering at us paying money to see it. Couldn't they have just made Earnest does Dallas?"
+        },
+        {
+          "label": "positive",
+          "text": "Bromwell High is nothing short of brilliant. Expertly scripted and perfectly delivered, this searing parody of a students and teachers at a South London Public School leaves you literally rolling with laughter. It's vulgar, provocative, witty and sharp. The characters are a superbly caricatured cross section of British society (or to be more accurate, of any society). Following the escapades of Keisha, Latrina and Natella, our three \"protagonists\" for want of a better term, the show doesn't shy away from parodying every imaginable subject. Political correctness flies out the window in every episode. If you enjoy shows that aren't afraid to poke fun of every taboo subject imaginable, then Bromwell High will not disappoint!"
+        },
+        {
+          "label": "negative",
+          "text": "I saw this feature as part of the Asian American Film Festival in New York and was horrified by the graphic, sado-masochistic, child pornography that I witnessed. The story line is hidden beneath way too many graphic sex scenes - and, not one is in the least bit erotic - sick is the more the feeling. The director seemed to be going for shock value rather the exploring the various levels of why these characters are like this. See it if you can stomach it - I still have flashbacks."
+        },
+        {
+          "label": "positive",
+          "text": "I bought this a year or more ago for $2 (yep, $2), left it on the shelf for ages, now watching DVDs while holed up with a cold. This is a haunting movie. Brilliant performances by all involved, especially the 6yo boy (about the only smiles you get in this movie). Plot reminds me of perhaps my favourite movie ever, Grosse Pointe Blank, but obviously that's lighthearted, this is heavy hearted. As a psychologist, a clinical and forensic psychologist, a shiver went up my spine when the identity of the new contract was revealed. Scary stuff! Brilliant work all round. Pete"
+        },
+        {
+          "label": "negative",
+          "text": "Everyone involved with this project should be ashamed as to the result of their efforts. Oh. I laughed a coupe of times , but I laughed a couple of times during Schindler's list also. They really screwed up a good premise."
+        },
+        {
+          "label": "positive",
+          "text": "Rosalind Russell executes a power-house performance as Rosie Lord, a very wealthy woman with greedy heirs. With an Auntie Mame-type character, this actress can never go wrong. Her very-real terror at being in an insane assylum is a wonderful piece of acting. Everyone should watch this."
+        },
+        {
+          "label": "negative",
+          "text": "I found the documentary entitled Fast, Cheap, and Out of Control to be a fairly interesting documentary. The documentary contained four \"mini\" documentaries about four interesting men. Each one of these men was extremely involved with his job, showing sheer love and enjoyment for one's job. The sad part, I must say, would have to be the subjects in which these individuals worked/studied. They were interesting for about five minutes, afterwards becoming boring and lasting entirely too long. The video was filmed in a very creative way though. I very much enjoyed the film of one thing with a voice dub over another. It played out excellent and also coincided nicely with the music."
+        },
+        {
+          "label": "positive",
+          "text": "Well, it definitely is unlike anything else directed by Lynch. No supernatural stuff, no violence, no profanity. Nevertheless, it is a beautiful flick. It's a little slow but perhaps that was intentional because it's the story of an old man's 6-week(that's my best guess for its duration) journey. The characters are everyday people and thus, they are believable. The performances are good and the final scene was incredibly touching. Everyone who has a sibling can relate to it. Lyle and Alvin don't even have to say anything. For a moment they are back in the old days and all the fighting is forgotten."
+        }
+      ]
+    },
+    "2": {
+      "accuracy": 0.91567958241317,
+      "positive_share": 0.5067255571170448,
+      "label_mass": 0.9917190919688753,
+      "n": 4981,
+      "seconds": 68.9,
+      "seconds_per_1k": 13.8,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "It felt like I watched this movie thousand times before.It was absolutely predictable.Every time the story tried to get a bit twisted,every time I awaited something interesting to happen, I saw nothing but what I expected. Like \"The bread factory opened up another facility,because there was not enough bread\". In two words:Flat story,that has become a clich\u00e9,bad acting,bad special effects...Only the dumb Russian cop,Vlad, was a bit funny while punishing around the bad guys.The pile of muscles was so incredibly STUPID,that it made me laugh at him for a moment. I wonder why i waste my time spitting on that shame-of-a-movie... It won't get worse (because it is not possible) :D"
+        },
+        {
+          "label": "positive",
+          "text": "A super comedy series from the 1990s (Two series were made in total) that suffered in the UK ratings due to poor scheduling. When you are up against established comedies like 'Minder', even the best new comedies are going to struggle to get noticed. Luckily, I caught the series from episode one and followed it avidly. I mentioned it to friends and family at the time, but everyone seemed to have been watching something else. Very, very frustrating. Anyway, I loved both series and never forgot it. Then I looked it up on the internet and found that an ultra-fan was trying to get both series released 'on his own'. Well, both series are now available on DVD. http://www.replaydvd.co.uk/joking_apart_S1.htm"
+        },
+        {
+          "label": "negative",
+          "text": "I have anticipated the various Sci-fi and thriller type movies this summer but was so disappointed about this particular film. While some people walked out of the film, I decided to stay, only to laugh along with the other moviegoers at the acting, lack of suspense, ridiculous ending and difficult to follow story line. I found myself almost as confused as the main character in the film. The only redeeming quality of the film was the soundtrack. This is one of those budding star films which they later regret doing. In retrospect, I wouldn't even rent this one, let alone pay more than $5 to see."
+        },
+        {
+          "label": "positive",
+          "text": "First I bough this movie on VHS than I just had to buy it on dvd, it is on of my favorite movies of all time. I have read the book, but I really think the movie is much better. I loved Gwyneth Paltrow as Emma and Jeremy Northam as Mr. Knightley was an excellent chose. He was brilliant! It's a 10/10 movie!!!"
+        },
+        {
+          "label": "negative",
+          "text": "Excruciatingly slow-paced, over-scripted black comedy with a too-clever premise and bad acting. Maybe this would have worked as a Twilight Zone or Tales from the Crypt episode, but by the last half, you just want it to get to its predictable ending and be done with it already."
+        },
+        {
+          "label": "positive",
+          "text": "I can't stand it when people go see a movie when they know they won't like it. My mom likes violent movies, so why did she see it? She rated it just to bring down the rating. So I know that's why it didn't have a higher rating. I give it a 6/10"
+        },
+        {
+          "label": "negative",
+          "text": "My life is about saving animals. I do volunteer work with a cat rescue organization. I am a vegetarian because I couldn't kill an animal even to sustain my life. I can't even kill a spider, I put it outdoors. The scene where the children throw rocks at the bird until it dies, with Sooner participating in an attempt to be accepted by the other children, made me sick and has haunted me ever since. It simply convinces me that human beings are pathetic in their need for acceptance. The ending - the foster parents adopt Sooner - does not redeem the depiction of animal cruelty. Why would anyone want their child to see this film?"
+        },
+        {
+          "label": "positive",
+          "text": "And my children love it now! Granted, I can watch it now and realize the animation wasn't that great, and that the plot is trite. Hey, if every villian introduced themselves by saying \"I ammmmm DAAAARRRKK HEEEEAAARRT\" I think they might be laughed at, but for young children it is a moral story with catchy music. Music so catchy, mind you, that I still had the words memorized after not seeing this film in twenty years. I would definitely suggest this one for younger children."
+        }
+      ]
+    },
+    "3": {
+      "accuracy": 0.9162818711102189,
+      "positive_share": 0.49588436057016666,
+      "label_mass": 0.9879179699273503,
+      "n": 4981,
+      "seconds": 72.2,
+      "seconds_per_1k": 14.5,
+      "gpu_memory_gb": 2.72,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Bela Lugosi as creepy insane scientist who uses orchids to woo brides in order to steal life essence for aged wife. The midget in this film is hilarious!! A lot of freaks, plus a lot of padding and no plot makes watching this film a nightmare. I loved how all the pieces fell together in the end in typical Hollywood fashion. The story never gets interesting, and you feel helpless as you watch. Usually I'd score bore flicks like this one low, but the midget added just enough creepiness and entertainent to gain a couple more points."
+        },
+        {
+          "label": "positive",
+          "text": "I didn't mind all the walking. People really did walk places back then. It loaned an air of authenticity to this period piece and some perspective on the technology of the Martians. I too was disappointed by the effects, in particular the \"Thunderchild\" scene, which I regard as one of the most exciting in the book. But I can't praise this film enough, for its faithfulness to Wells's story! It's about time. The actors are likable and the performances are charming. Also this film is very much worth seeing just to hear Jamie Hall's truly great musical score. It was interesting to see the same actor play both the writer and his brother in London."
+        },
+        {
+          "label": "negative",
+          "text": "this is just a terrible 'comedy' -- it really is a bad film. there are no funny elements. no jokes that are funny. i don't know how some people can claim this dismal short film could be 'smartest' or 'quality.' perhaps if its the only film that a person has seen you can make that claim of the brothers. but, i have seen thousands of better films: namely leonard part six (now, that's funny)! i don't know how the brothers is even considered eligible to be listed on the internet movie database: its more like a home video than an actual film. jokes aside, just skip this film. a root canal is more enjoyable that this cliche-ridden unfunny material."
+        },
+        {
+          "label": "positive",
+          "text": "I used to watch this show as a child, and I loved it! I watched it when it came on Toonami YEARS ago....Sheesh, I sound so old! I must've been 13 or 14 when it came on...But anyways, it had a great plot line, and I'm one of those girlie-girls who watched (and ADORED) Sailormoon, and I enjoyed it very much. The animation wasn't the best....Quite amusing in some parts, actually, and the voice acting was EXTREMELY lame in the beginning, but it was all a good watch, and I found myself sucked into it day after day. Samurai Troopers/Ronin Warriors is a classic, and an all-time one of my faves. Go Ryo!!!!"
+        },
+        {
+          "label": "negative",
+          "text": "The cover on the DVD and disc is freaking awesome, you would think they made a movie about sweet tooth from twisted metal black which is still a really great idea, but this movie's actors are worst then Ben's performance in pearl harbor, porno's have better quality and better actors. i was gonna buy the DVD but luckily i rented it first, the plot and script are also horrible, nothing seems to go to together so the movie really never makes sense. The poor attempts to frighten you using flashback scenes are worse then ones used in 80's sitcom shows and in the end it'll leave you wanting to bang your head against the wall of your house."
+        },
+        {
+          "label": "positive",
+          "text": "Lloyd Bridges as Mike Nelson and his boat were all the stars of this series. What made it so good to me when I watched it was the real feel of going underwater. The show exhibits a youthful energy energy for exploration under water which is infectious. The show was educational as well showing the viewer things about scuba diving from someone who appeared to be a consummate pro, Mike Nelson. There were excellent shows, and the program always appeared to be well produced. Granted, the drama in the scripts sometimes hit the same notes in more than 1 episode but each show holds it's own with any other show produced during this era, the infancy of American television."
+        },
+        {
+          "label": "negative",
+          "text": "This film is not even worth walking to the movie theatre. No jokes, but stupid and boring laughing on repeated disgusting stuff. The music and the girls are great, unfortunately you have to watch the whole movie to enjoy them. It was weak, very very weak."
+        },
+        {
+          "label": "positive",
+          "text": "This is one of my favorite movies of all time. I loved Rain Man with Dustin Hoffman and Tom Cruise. This movie is in some ways similar, but makes Rain Man seem artificial, shallow, unemotional, and trivial by comparison."
+        }
+      ]
+    },
+    "4": {
+      "accuracy": 0.9144578313253012,
+      "positive_share": 0.49738955823293174,
+      "label_mass": 0.9934531661281624,
+      "n": 4980,
+      "seconds": 69.8,
+      "seconds_per_1k": 14.0,
+      "gpu_memory_gb": 2.71,
+      "demos": [
+        {
+          "label": "negative",
+          "text": "Joel Schumaker directs the script he co-wrote and has a group of Georgetown grads confronted with adult life situations. The story line is a scrambled mess, but some scenes are actually good. There is a lot of wasted talent and time here. The cast is more impressive than the movie. Featured are Demi Moore, Rob Lowe, Judd Nelson, Andrew McCarthy, Emilio Estevez, Ally Sheedy and Mare Winningham. The most notable being McCarthy and Moore. Lowe is quite obnoxious. Coming of age is not so damn easy."
+        },
+        {
+          "label": "positive",
+          "text": "I have to say I quite enjoyed Soldier. Russell was very good as this trained psychopath rediscovering his humanity. Very watchable and nowhere near as bad as I'd been led to believe. Yes it has problems but provides its share of entertainment."
+        },
+        {
+          "label": "negative",
+          "text": "I recently bought the DVD, forgetting just how much I hated the movie version of \"A Chorus Line.\" Every change the director Attenborough made to the story failed. By making the Director-Cassie relationship so prominent, the entire ensemble-premise of the musical sails out the window. Some of the musical numbers are sped up and rushed. The show's hit song gets the entire meaning shattered when it is given to Cassie's character. The overall staging is very self-conscious. The only reason I give it a 2, is because a few of the great numbers are still able to be enjoyed despite the film's attempt to squeeze every bit of joy and spontaneity out of it."
+        },
+        {
+          "label": "positive",
+          "text": "I watched this movie after watching Practical Magic, and the older film was far superior. I liked the way the lighting, makeup, and costumes changed as Gillian changed in the story. Jimmy Stewart's mannerisms didn't do a lot for me in this film, but I suppose they did serve to highlight the reserve of Gillian's character. I was also struck by Nicky's and Gillian's mannerisms--it was as if the director wanted him to appear effeminate and Gillian to appear masculine. The gestures Nicky makes when he's showing Redlich his powers especially struck me. I've never thought of warlocks as being effeminate, so it was an interesting way of contrasting those characters."
+        },
+        {
+          "label": "negative",
+          "text": "There was a Bugs Bunny cartoon titled \"Baby Buggy Bunny\" that was EXACTLY this plot. Baby-faced Finster robbed a bank and the money in the carriage rolled away and fell into Bug's rabbit hole. He dressed up as a baby to get into Bugg's hole to retrieve the money. The scene in \"Little Man\" where he's looking in the bathroom mirror shaving with a cigar in his mouth is straight from the cartoon. This was a hilarious 5-minute cartoon; not so much an entire movie. If you are really interested in this, buy the Bugs Bunny DVD. It's was much more original the first time (1954). Plus you'll get a lot more classic Bugs Bunny cartoons to boot!"
+        },
+        {
+          "label": "positive",
+          "text": "I was amazed at the improvements made in an animated film. If you sit close to the screen, you will see the detail in the grass and surface structures. The detail, colors, and shading are at least an order of magnitude better than Toy Story. How they were able to pull off the shading, I will never know. I do hope that PIXAR will provide a documentary on how the film was produced so I can find out how all this was accomplished. Based on this film, I think animated films of the future will be judged on the basis of this film."
+        },
+        {
+          "label": "negative",
+          "text": "I have read the novel Reaper of Ben Mezrich a fews years ago and last night I accidentally came to see this adaption. Although it's been years since I read the story the first time, the differences between the novel and the movie are humongous. Very important elements, which made the whole thing plausible are just written out or changed to bad. If the plot sounds interesting to you: go and get the novel. Its much, much, much better. Still 4 out of 10 since it was hard to stop watching because of the great basic plot by Ben Mezrich."
+        },
+        {
+          "label": "positive",
+          "text": "This is one of my favorite movies of all time. It's great and the acting is brilliant. In the scene in which Michael Caine calls the police in tears and then stops the waterworks the second he finishes the call really displays Caine's brilliance. The twists are a lot of fun. The film is top-notch."
+        }
+      ]
+    }
+  },
+  "mean_accuracy": 0.9149132486581539,
+  "std_accuracy": 0.0029357855198221005
+}
